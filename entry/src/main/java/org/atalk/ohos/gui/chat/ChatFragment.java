@@ -21,6 +21,8 @@ import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
 import android.graphics.drawable.AnimationDrawable;
 import android.graphics.drawable.Drawable;
 import android.net.Uri;
@@ -102,7 +104,6 @@ import net.java.sip.communicator.service.protocol.event.MessageDeliveryFailedEve
 import net.java.sip.communicator.service.protocol.event.MessageReceivedEvent;
 import net.java.sip.communicator.util.ByteFormat;
 import net.java.sip.communicator.util.GuiUtils;
-import net.java.sip.communicator.util.StatusUtil;
 
 import org.atalk.ohos.BaseFragment;
 import org.atalk.ohos.R;
@@ -115,6 +116,7 @@ import org.atalk.ohos.gui.chat.filetransfer.FileHistoryConversation;
 import org.atalk.ohos.gui.chat.filetransfer.FileHttpDownloadConversation;
 import org.atalk.ohos.gui.chat.filetransfer.FileReceiveConversation;
 import org.atalk.ohos.gui.chat.filetransfer.FileSendConversation;
+import org.atalk.ohos.gui.contactlist.model.BaseContactListAdapter;
 import org.atalk.ohos.gui.contactlist.model.MetaContactRenderer;
 import org.atalk.ohos.gui.share.ShareActivity;
 import org.atalk.ohos.gui.share.ShareUtil;
@@ -524,12 +526,11 @@ public class ChatFragment extends BaseFragment implements ChatSessionManager.Cur
             }
             else if (chatListView != null) {
                 // Init the history & ChatType background color
-                // Complete the loadHistoryTask before init the chatController; avoid crashes with send message cache update.
+                // Start the loadHistoryTask, leave init the chatController.onShow at the end;
+                // minimize ANR with send message cache update.
                 chatStateView.setVisibility(View.INVISIBLE);
                 initAdapter();
 
-                // Timber.d("Init controller: %s", hashCode());
-                mChatController.onShow();
                 // Also register global status listener
                 AppGUIActivator.getLoginRenderer().addGlobalStatusListener(globalStatusListener);
 
@@ -537,6 +538,9 @@ public class ChatFragment extends BaseFragment implements ChatSessionManager.Cur
                 mCryptoFragment.addCryptoModeListener(currentChatTransport.getDescriptor(), this);
                 // initBackgroundColor();
                 changeBackground(mCFView, mChatPanel.getChatType());
+
+                // Timber.d("Init controller: %s", hashCode());
+                mChatController.onShow();
             }
         }
         else {
@@ -557,7 +561,7 @@ public class ChatFragment extends BaseFragment implements ChatSessionManager.Cur
         if (!historyLoaded) {
             /*
              * chatListAdapter.isEmpty() is used as init flag, chatPanel.msgCache must be
-             * cleared. Otherwise it will cause chatPanel.getHistory to return old data when the
+             * cleared. Otherwise, it will cause chatPanel.getHistory to return old data when the
              * underlying data changed or adapter has been cleared
              */
             loadHistoryTask = new LoadHistoryTask(chatListAdapter.isEmpty());
@@ -1279,7 +1283,6 @@ public class ChatFragment extends BaseFragment implements ChatSessionManager.Cur
                     // ChatPanel#updateCacheMessage also update the same instance of chatMessage in MessageDisplay;
                     // clear msgBody so it can be rebuilt with the new chatMessage Content.
                     msgDisplays.get(index).update(message);
-
                     runOnUiThread(() -> {
                         chatListAdapter.notifyDataSetInvalidated();
                     });
@@ -1801,7 +1804,7 @@ public class ChatFragment extends BaseFragment implements ChatSessionManager.Cur
          * @param sender the <code>ChatMessage</code> sender.
          */
         private void updateStatusAndAvatarView(MessageViewHolder viewHolder, String sender) {
-            Drawable avatar = null;
+            byte[] avatar = null;
             Drawable status = null;
             if (viewHolder.viewType == INCOMING_MESSAGE_VIEW) {
                 // FFR: NPE
@@ -1811,17 +1814,17 @@ public class ChatFragment extends BaseFragment implements ChatSessionManager.Cur
                 Object descriptor = mChatPanel.getChatSession().getDescriptor();
                 if (descriptor instanceof MetaContact) {
                     MetaContact metaContact = (MetaContact) descriptor;
-                    avatar = MetaContactRenderer.getAvatarDrawable(metaContact);
+                    avatar = MetaContactRenderer.getAvatarImage(metaContact);
                     status = MetaContactRenderer.getStatusDrawable(metaContact);
                 }
                 else {
                     if (sender != null) {
                         Contact contact = getContact(sender);
-                        // If we have found a contact the we set also its avatar and status.
+                        // If we have found a contact, then we set also its avatar and status.
                         if (contact != null) {
-                            avatar = MetaContactRenderer.getCachedAvatarFromBytes(contact.getImage(false));
+                            avatar = contact.getImage(false);
                             PresenceStatus pStatus = contact.getPresenceStatus();
-                            status = MetaContactRenderer.getCachedAvatarFromBytes(StatusUtil.getContactStatusIcon(pStatus));
+                            status = pStatus.getStatusIcon();
                         }
                     }
                 }
@@ -2384,28 +2387,23 @@ public class ChatFragment extends BaseFragment implements ChatSessionManager.Cur
      * Sets the avatar icon for the given avatar view.
      *
      * @param avatarView the avatar image view
-     * @param avatarDrawable the avatar drawable to set
+     * @param avatarImage the avatar drawable to set
      */
-    public static void setAvatar(ImageView avatarView, Drawable avatarDrawable) {
-        if (avatarDrawable == null) {
-            avatarDrawable = ContextCompat.getDrawable(aTalkApp.getInstance(), R.drawable.contact_avatar);
-        }
-        if (avatarView != null) {
-            avatarView.setImageDrawable(avatarDrawable);
-        }
+    public static void setAvatar(ImageView avatarView, byte[] avatarImage) {
+        BaseContactListAdapter.setAvatar(avatarView, avatarImage);
     }
 
     /**
      * Sets the status of the given view.
      *
      * @param statusView the status icon view
-     * @param statusDrawable the status drawable
+     * @param statusIcon the status Drawable.
      */
-    public void setStatus(ImageView statusView, Drawable statusDrawable) {
+    public void setStatus(ImageView statusView, Drawable statusIcon) {
         // File Transfer messageHolder does not have a statusView for update;
         // cmeng - server shut down causing null pointer, why???
         if (statusView != null)
-            statusView.setImageDrawable(statusDrawable);
+            statusView.setImageDrawable(statusIcon);
     }
 
     /**

@@ -1,5 +1,7 @@
 package org.atalk.service.httputil;
 
+import android.text.TextUtils;
+
 import java.io.IOException;
 import java.net.InetAddress;
 import java.net.InetSocketAddress;
@@ -13,9 +15,9 @@ import java.util.concurrent.TimeUnit;
 import javax.net.ssl.SSLSocketFactory;
 import javax.net.ssl.X509TrustManager;
 
-import org.apache.http.conn.ssl.StrictHostnameVerifier;
-import org.apache.http.util.TextUtils;
 import org.atalk.ohos.BuildConfig;
+
+import org.apache.http.conn.ssl.StrictHostnameVerifier;
 import org.json.JSONObject;
 
 import okhttp3.Call;
@@ -55,8 +57,9 @@ public class OkHttpUtils {
     public static Proxy getProxy() {
         final InetAddress localhost;
         try {
-            localhost = InetAddress.getByAddress(new byte[]{127, 0, 0, 1});
-        } catch (final UnknownHostException e) {
+            localhost = InetAddress.getByAddress(new byte[] {127, 0, 0, 1});
+        }
+        catch (final UnknownHostException e) {
             throw new IllegalStateException(e);
         }
         return new Proxy(Proxy.Type.SOCKS, new InetSocketAddress(localhost, 9050));
@@ -83,7 +86,8 @@ public class OkHttpUtils {
             final SSLSocketFactory sf = (SSLSocketFactory) SSLSocketFactory.getDefault();
             builder.sslSocketFactory(sf, trustManager);
             builder.hostnameVerifier(new StrictHostnameVerifier());
-        } catch (final GeneralSecurityException ignored) {
+        }
+        catch (final GeneralSecurityException ignored) {
         }
     }
 
@@ -102,7 +106,8 @@ public class OkHttpUtils {
         ResponseBody respBody = null;
         try (Response response = client.newCall(request).execute()) {
             respBody = response.body();
-        } catch (Exception e) {
+        }
+        catch (Exception e) {
             Timber.w("Exception: %s", e.getMessage());
         }
 
@@ -136,7 +141,7 @@ public class OkHttpUtils {
 
         if (jsonObject != null && jsonObject.length() > 0) {
             String content = jsonObject.toString();
-            RequestBody formBody = RequestBody.create (content, JSON);
+            RequestBody formBody = RequestBody.create(content, JSON);
             reqBuilder.post(formBody);
         }
 

@@ -45,6 +45,7 @@ import net.java.sip.communicator.util.ConfigurationUtils;
 
 import org.atalk.ohos.R;
 import org.atalk.ohos.aTalkApp;
+import org.atalk.ohos.gui.account.AccountsListActivity;
 import org.atalk.ohos.gui.actionbar.ActionBarStatusFragment;
 import org.atalk.ohos.gui.call.CallHistoryFragment;
 import org.atalk.ohos.gui.chat.chatsession.ChatSessionFragment;
@@ -147,12 +148,15 @@ public class aTalk extends MainMenuActivity {
         // allow 15 seconds for first launch login to complete before showing history log if the activity is still active
         ChangeLog cl = new ChangeLog(this);
         if (cl.isFirstRun()) {
+            // remove unused account properties.
+            AccountsListActivity.removeAccountIconPath();
             runOnUiThread(() -> new Handler(Looper.getMainLooper()).postDelayed(() -> {
                 if (!isFinishing()) {
                     cl.getLogDialog().show();
                 }
             }, 15000));
         }
+        // AccountsListActivity.removeAccountIconPath();
     }
 
     /**

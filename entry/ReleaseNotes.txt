@@ -1,5 +1,33 @@
 Project aTalk-ohos Release Notes
 =========================================================================
+Version:        1.10.000 (110000)
+Release Date:   12/11/2026
+Author:         cmeng
+- Sync source to atalk-android 6.6.0
+- Fix "Chatroom info change" crashes on access; context not initialize and missing newInstance() function.
+- Enable R8 App Optimization, enforced by Google Play Store. Current poor optimization implementation causes most aTalk features to fail. Required aTalk source changes and 100% retesting of every aTalk features.
+- Avoid use of getIdentifier(), getI18NString(), and fix incorrect string Id access; shrinkResources option does not take care their usages.
+- Remove aTalk unused res xml files, and definitions in string.xml manually.
+- Remove all ResourceManagement classes, dependent resources, XML and flat files based properties supports;
+  Classes: ColorPack, ImagePack, LanguagePack, ResourcePack, SettingsPack, SkinPack and SoundPack.
+  Resources: colors.properties, defaults.properties, image_path.properties, images.properties, sounds.properties
+- Remove aTalk unused classes and functions implementation:
+  * ProtocolIcon and its related classes/functions, aTalk supports only Jabber protocol with its defined protocolIcon.
+  * SkinJarBuilder.java
+- Optimise aTalk source and remove all unused Java stubs classes.
+- Change AESCrypto#CIPHER_ALGORITHM to "AES/CBC/PKCS7Padding" from unsecured "AES/ECB/PKCS7Padding".
+- Enable PepEventOmemoListener for OmemoDeviceListElement_VOmemo only if user selected omemo2 support.
+  Otherwise, publishing device list mixes both axolotl and omemo:2 elements
+- Must request user to grant UseFullScreenIntent for Android API >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE if denied;
+  otherwise call receive alert UI is not shown when device is in sleep mode.
+- Improve and add permission UI for Ignore Battery Optimization and UseFullScreenIntent requests.
+- Default Telephony VoIP-PBX domain to registered user domain prefixed with "pbx."
+- When READ_CONTACTS permission is not granted. Telephony VoIP-PBX will not load Android Contacts for user selection,
+  nor it shows any error message.
+- Must initialize with a valid userId during AccountRegistrationImpl#loadAccount(); else getOverridePhoneSuffix() will have NPR exception in account setting.
+- Upgrade jni library: ffmpeg 9.0.2 <= 5.1.4
+
+=========================================================================
 Version:        1.01.010 (101010)
 Release Date:   09/21/2026
 Author:         cmeng

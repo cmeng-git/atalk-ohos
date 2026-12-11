@@ -146,8 +146,12 @@ public class UpdateServiceImpl implements UpdateService {
 
         if ((downloadLink != null)) {
             if (!mIsLatest) {
-                if (checkLastDLFileAction() < DownloadManager.ERROR_UNKNOWN)
+                if (checkLastDLFileForAction() < DownloadManager.ERROR_UNKNOWN)
                     return;
+
+        // Fake current version for testing.
+        // currentVersion = "00.30.00";
+        // currentVersionCode = 30000;
 
                 Context context = aTalkApp.getInstance();
                 String title = context.getString(R.string.update_install_update);
@@ -161,16 +165,17 @@ public class UpdateServiceImpl implements UpdateService {
                         InputStream inputStream = mHttpConnection.getInputStream();
                         String releaseNotes = IOUtils.toString(inputStream, StandardCharsets.UTF_8);
 
+                        // Pattern pattern = Pattern.compile("(Project aTalk.+?Author:.+?)Version:\\s+" + currentVersion, Pattern.DOTALL);
                         Pattern pattern = Pattern.compile("<changelog>.+?(<release version.+?)<release version=\"" + currentVersion, Pattern.DOTALL);
                         Matcher matcher = pattern.matcher(releaseNotes);
                         if (matcher.find()) {
                             historyText = matcher.group(1);
                             if (historyText != null) {
                                 historyText = historyText
-                                        .replaceAll("<release", "<b>Release")
+                                        .replace("<release", "<b>Release")
                                         .replaceAll("versioncode.+?\">", "</b>")
-                                        .replaceAll("<change", "&#9210; <change")
-                                        .replaceAll("\n", "<br />");
+                                        .replace("<change", "&#9210; <change")
+                                        .replace("\n", "<br />");
                             }
                         }
                     }
@@ -207,7 +212,7 @@ public class UpdateServiceImpl implements UpdateService {
                             @Override
                             public boolean onConfirmClicked(DialogActivity dialog) {
                                 if (aTalk.hasWriteStoragePermission(aTalk.getInstance(), true)) {
-                                    if (checkLastDLFileAction() >= DownloadManager.ERROR_UNKNOWN) {
+                                    if (checkLastDLFileForAction() >= DownloadManager.ERROR_UNKNOWN) {
                                         downloadApk();
                                     }
                                 }
@@ -231,15 +236,17 @@ public class UpdateServiceImpl implements UpdateService {
      *
      * @return Last DownloadManager status; default to DownloadManager.ERROR_UNKNOWN if status unknown
      */
-    private int checkLastDLFileAction() {
+    private int checkLastDLFileForAction() {
         // Check old or scheduled downloads
         int lastJobStatus = DownloadManager.ERROR_UNKNOWN;
 
         List<Long> previousDownloads = getOldDownloads();
         if (!previousDownloads.isEmpty()) {
             long lastDownload = previousDownloads.get(previousDownloads.size() - 1);
+            int[] status = checkDownloadStatus(lastDownload);
 
-            lastJobStatus = checkDownloadStatus(lastDownload);
+            lastJobStatus = status[0];
+            int reason = status[1];
             if (lastJobStatus == DownloadManager.STATUS_SUCCESSFUL) {
                 DownloadManager downloadManager = aTalkApp.getDownloadManager();
                 Uri fileUri = downloadManager.getUriForDownloadedFile(lastDownload);
@@ -259,7 +266,7 @@ public class UpdateServiceImpl implements UpdateService {
                 // Download id return failed status, remove failed id and retry
                 removeOldDownloads();
                 DialogActivity.showDialog(aTalkApp.getInstance(),
-                        R.string.update_install_update, R.string.update_download_failed);
+                        R.string.update_install_update, R.string.update_download_failed, reason);
             }
         }
         return lastJobStatus;
@@ -413,16 +420,41 @@ public class UpdateServiceImpl implements UpdateService {
      * {@link DownloadManager#STATUS_FAILED} will be returned.
      */
     @SuppressLint("Range")
-    private int checkDownloadStatus(long id) {
+    private int[] checkDownloadStatus(long id) {
         DownloadManager downloadManager = aTalkApp.getDownloadManager();
         DownloadManager.Query query = new DownloadManager.Query();
         query.setFilterById(id);
+        int[] status = new int[2];
 
         try (Cursor cursor = downloadManager.query(query)) {
-            if (!cursor.moveToFirst())
-                return DownloadManager.STATUS_FAILED;
-            else
-                return cursor.getInt(cursor.getColumnIndex(DownloadManager.COLUMN_STATUS));
+            if (!cursor.moveToFirst()) {
+                status[0] = DownloadManager.STATUS_FAILED;
+                status[1] = DownloadManager.ERROR_INSUFFICIENT_SPACE;
+
+                List<Long> downloadIds = new ArrayList<>();
+                try (Cursor cursor1 = downloadManager.query(new DownloadManager.Query())) {
+                    if (cursor1 != null) {
+                        // Find the column index for the unique download ID
+                        int idColumnIndex = cursor1.getColumnIndex(DownloadManager.COLUMN_ID);
+
+                        // Iterate through the results and collect the IDs
+                        while (cursor1.moveToNext()) {
+                            long downloadId = cursor1.getLong(idColumnIndex);
+                            downloadIds.add(downloadId);
+                        }
+                        Timber.e("Failed Id: %s; %s", id, downloadIds);
+                    }
+                } catch (Exception e) {
+                    Timber.e("Check Download Status: %s", e.getMessage());
+                }
+            }
+            else {
+                int statusIndex = cursor.getColumnIndex(DownloadManager.COLUMN_STATUS);
+                int reasonIndex = cursor.getColumnIndex(DownloadManager.COLUMN_REASON);
+                status[0] = cursor.getInt(statusIndex);
+                status[1] = cursor.getInt(reasonIndex);
+            }
+            return status;
         }
     }
 
@@ -453,7 +485,7 @@ public class UpdateServiceImpl implements UpdateService {
     private class DownloadReceiver extends BroadcastReceiver {
         @Override
         public void onReceive(Context context, Intent intent) {
-            if (checkLastDLFileAction() < DownloadManager.ERROR_UNKNOWN)
+            if (checkLastDLFileForAction() < DownloadManager.ERROR_UNKNOWN)
                 return;
 
             // unregistered downloadReceiver
@@ -562,10 +594,6 @@ public class UpdateServiceImpl implements UpdateService {
         currentVersion = versionService.getCurrentVersionName();
         currentVersionCode = versionService.getCurrentVersionCode();
 
-        // Fake current version for testing.
-        // currentVersion = "00.30.00";
-        // currentVersionCode = 30000;
-
         try {
             if (isValidateLink(updateLink)) {
                 InputStream inputStream = mHttpConnection.getInputStream();
@@ -575,6 +603,7 @@ public class UpdateServiceImpl implements UpdateService {
 
                 latestVersion = mProperties.getProperty("last_version");
                 latestVersionCode = Long.parseLong(mProperties.getProperty("last_version_code"));
+
                 downloadLink = urlApk.replace("%s", latestVersion) + fileNameApk;
                 if (isValidateLink(downloadLink)) {
                     // return true if current running application is already the latest
