@@ -73,7 +73,7 @@
     <string name="call_transfer">Übertragung</string>
     <string name="call_transfer_failed">Weiterleitung des Anrufs fehlgeschlagen: %1$s ⇢ %2$s\n%3$s</string>
     <string name="call_transfer_hint">Wählen Sie den Kontakt aus, an den Sie das Gespräch weiterleiten möchten.</string>
-    <string name="call_transfer_msg">%1$s Anruf weiterleiten an %2$s</string>
+    <string name="call_transfer_msg">%1$s Anruf weiterleiten an… %2$s</string>
 
     <string name="attach_picture">Bilder</string>
     <string name="attach_take_picture">Bild aufnehmen</string>
@@ -83,7 +83,7 @@
     <string name="delete">Löschen</string>
     <string name="edit">Bearbeiten</string>
     <string name="forward">Vorwärts…</string>
-    <string name="chat_message_long_press_hint">Vermeide bitte in den Textbereich zu klicken um mehrere Objekte zu markieren</string>
+    <string name="chat_message_long_press_hint">Vermeide bitte in den Textbereich zu klicken um mehrere Objekte zu markieren.</string>
     <string name="quote">Zitat</string>
     <string name="reply">Antworten</string>
     <string name="retract">Einfahren</string>
@@ -125,7 +125,7 @@
     <string name="add_group_error_local">Kann folgende Gruppe nicht anlegen: %1$s. Local IO Error.</string>
     <string name="add_group_error_exist">Die Gruppe %1$s existiert schon in der Kontaktliste. Bitte wähle einen anderen Namen.</string>
     <string name="add_group_error_network">Kann folgende Gruppe nicht anlegen: %1$s. Netzwerk-Fehler. Bitte überprüfen deine Netzwerkverbindung.</string>
-    <string name="add_group_failed">Kann folgende Gruppe nicht anlegen:%1$s.</string>
+    <string name="add_group_failed">Kann folgende Gruppe nicht anlegen: %1$s.</string>
     <string name="add_group_error_empty_name">Der Gruppenname darf nicht leer sein.</string>
     <string name="add_group_name">Gruppenname eingeben</string>
     <string name="answer">Antworten…</string>
@@ -169,8 +169,6 @@
     <string name="call_no_audio_codec">Kein Audiocodec aktiviert.</string>
     <string name="call_no_device_codec_H">Das Gerät oder der Codec ist in \'Einstellungen…\' nicht richtig konfiguriert: %1$s</string>
     <string name="call_no_matching_format">Es wurden keine passenden Mediaformate zum eigehenden Anruf %1$s gefunden. Bitte überprüfe das Gerät und dessen Codecs unter \'Einstellungen…\'.</string>
-    <string name="call_video">Videoanruf</string>
-    <string name="call_with">Gespräch mit:</string>
 
     <string name="cancel">Zurück</string>
     <string name="contact_invalid">Der ausgewählte Kontakt ist nicht gültig: %1$s</string>
@@ -202,7 +200,7 @@
     <string name="chatroom_user_left">hat %1$s verlassen</string>
     <string name="chatroom_user_quit">hat %1$s beendet</string>
     <string name="chatroom_not_exist">Der Chatraum %1$s wurde auf Server %2$s nicht gefunden. Bitte überprüfe die Schreibweise.</string>
-    <string name="chatroom_not_connected">Du musst online sein um dem Chatraum  %1$s beitreten zu können.</string>
+    <string name="chatroom_not_connected">Du musst online sein um dem Chatraum %1$s beitreten zu können.</string>
     <string name="chatroom_leave_not_connected">Du musst online sein um einen Chatraum verlassen zu können.</string>
     <string name="chatroom_not_joined">Du musst einen Chatraum betreten haben bevor du weitere Handlungen mit ihm vornehmen kannst.</string>
     <string name="chatroom_required_password">Der %1$s Chatraum fragt nach einem Passwort.</string>
@@ -214,8 +212,7 @@
     <string name="connected">Verbunden</string>
     <string name="connecting_">Verbinde mit %1$s</string>
     <string name="connecting_status">Verbinde…</string>
-    <string name="connection_failed_message">Verbindung über dieses Konto fehlgeschlagen, Benutzername: %1$s\n
-      Servername: %2$s\nBitte überprüfen die Netzwerkverbindung.</string>
+    <string name="connection_failed_message">Verbindung über dieses Konto fehlgeschlagen, Benutzername: %1$s\n Servername: %2$s\nBitte überprüfen die Netzwerkverbindung.</string>
     <string name="connecting">Verbinde</string>
     <string name="contact_active">** %1$s ist aktiv</string>
     <string name="contact_composing">** %1$s ist am Schreiben</string>
@@ -250,7 +247,7 @@
     <string name="http_authorization_request">HTTP-Autorisierungsanforderung</string>
     <string name="http_authorization_request_instruction">HTTP (%1$s) Autorisierung für %2$s\nValidierungscode: %3$s\nNehmen Sie diese Kontoanforderung an:\n%4$s?\n\nGegebene ID auf Website überprüfen, falls verfügbar</string>
     <string name="app_libraries">aTalk benutzt folgende Bibliotheken von Drittanbietern: %1$s</string>
-    <string name="atalk_doap">aTalk funktioniert nahtlos mit nahezu allen im Netzwerk verfügbaren XMPP-Servern; die einzige Einschränkung besteht in den vom Server unterstützten Funktionen. Eine Liste der unterstützten XEPs und Standards für XMPP-Clients finden Sie unter &lt;a href="https://xmpp.org/doap/atalk.doap">atalk.doap&lt;/a>.</string>
+    <string name="atalk_doap">aTalk funktioniert nahtlos mit nahezu allen im Netzwerk verfügbaren XMPP-Servern; die einzige Einschränkung besteht in den vom Server unterstützten Funktionen. Eine Liste der unterstützten XEPs und Standards für XMPP-Clients finden Sie unter &lt;a href="https://xmpp.org/doap/atalk.doap"&gt;atalk.doap&lt;/a&gt;.</string>
     <string name="powered_by">Unterstützt von atalk.org</string>
 
     <!-- PTT Chat -->
@@ -346,7 +343,7 @@
     <string name="history_erase_all">Alle Chatverlaufe löschen</string>
     <string name="history_purge_for_contact_warning">Möchten Sie wirklich alle ausgewählten Nachrichten für %1$s löschen?</string>
     <string name="history_purge_all_warning">Willst du wirklich alle Nachrichten von allen Kontakten Entitäten?</string>
-    <string name="history_purge_count">Anzahl der betroffenen historischen Datensätze: %1$s</string>
+    <string name="history_purge_count">Anzahl der gelöschten Verlaufsdatensätze: %1$s</string>
     <string name="history_purge_error">Fehler beim Löschen der Nachrichten von %1$s.</string>
     <string name="history_purge_media">Löschen Sie Medien von meinem Telefon</string>
 
@@ -420,7 +417,7 @@
 
     <string name="join_automatically">Automatisch beitreten</string>
     <string name="lmc_not_supported">Der Empfänger unterstützt keine Korrektur der letzten Nachricht.</string>
-    <string name="last_seen">Heute:%1$s</string>
+    <string name="last_seen">Heute: %1$s</string>
     <string name="leave_chat_room">Chatraum verlassen</string>
     <string name="locally_on_hold">Lokal auf Abruf</string>
     <string name="login_credential">Login Benutzerdaten</string>
@@ -683,7 +680,7 @@
     <string name="update_up_to_date">Die installierte Version: (%1$s-%2$s) ist aktuell. Online verfügbare Version: (%3$s-%4$s).</string>
     <string name="update_new_version_none">Keine neue Version</string>
     <string name="update_install_update">Updates installieren</string>
-    <string name="update_download_failed">Fehler beim Herunterladen des neuen Updates (%s)!</string>
+    <string name="update_download_failed">Fehler beim Herunterladen des neuen Updates (%1$s)!</string>
     <string name="update_version_invalid">Heruntergeladene apk stimmt nicht überein; tatsächlich: %1$s (%2$s)</string>
     <string name="update_new_version_available">Eine neue Softwareversion (%1$s) ist verfügbar.</string>
 
@@ -781,10 +778,9 @@
     <string name="imedia_security_retry_rate_exceeded">&lt;html&gt;Zu viele Versuche während der Sicherheitsaushandlung. Dies kann bedeuten, dass der andere Teilnehmer Probleme mit der Internetverbindung hat.&lt;br/&gt;&lt;b&gt;Dein Anruf ist unverschlüsselt&lt;br&gt;&lt;br/&gt;Fehlercode: %1$s&lt;/html&gt;</string>
     <string name="media_security_internal_protocol_error">&lt;html&gt;Interner Protokollfehler aufgetreten.&lt;br/&gt;&lt;b&gt;Ihr Anruf läuft unverschlüsselt.&lt;/b&gt;&lt;br/&gt;Fehlercode: %1$s&lt;/html&gt;</string>
     <string name="media_security_warning_no_rs_match">&lt;html&gt;Kein gemeinsames Passwort verfügbar.&lt;br/&gt;&lt;b&gt;SAS-Verifizierung wird empfohlen&lt;/b&gt;&lt;/html&gt;</string>
-    <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Ein erwartetes gemeinsames Passwort
-    fehlt.&lt;br/&gt;&lt;b&gt;SAS-Verifikation ist erforderlich.&lt;/b&gt;&lt;br/&gt;Wenn SAS-Codes nicht übereinstimmen, dann auflegen und neu versuchen.&lt;/html&gt;</string>
+    <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Ein erwartetes gemeinsames Passwort fehlt.&lt;br/&gt;&lt;b&gt;SAS-Verifikation ist erforderlich.&lt;/b&gt;&lt;br/&gt;Wenn SAS-Codes nicht übereinstimmen, dann auflegen und neu versuchen.&lt;/html&gt;</string>
     <string name="media_security_zrtp_generic_message">&lt;html&gt;Ein schwerwiegendes ZRTP-Problem wurde erkannt.&lt;br/&gt;&lt;b&gt;Ihr Anruf läuft unverschlüsselt.&lt;br&gt;&lt;br/&gt;Fehlercode: %1$s&lt;/html&gt;</string>
-    <string name="media_security_zrtp_handshake_timeout">Der Anruf ist nicht sicher; RTP-Handshake-Timeout:%1$s</string>
+    <string name="media_security_zrtp_handshake_timeout">Der Anruf ist nicht sicher; RTP-Handshake-Timeout: %1$s</string>
 
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">Die Anrufverschlüsselung wurde beendet: %1$s</string>
@@ -796,9 +792,9 @@
     <string name="omemo_authbuddy_local_fingerprint">Mein Fingerprint %1$s:\n%2$s</string>
     <string name="omemo_authbuddy_verify_buddy">Chatpartner überprüfen</string>
     <string name="omemo_identity_keypairs_missing">Erstellen Sie OMEMO IdentityKeyPairs für: %1$s</string>
-    <string name="omemo_identity_key_invalid">Ungültiger IdentityKey für OMEMO-Gerät: %1$s.\nException:%2$s.</string>
+    <string name="omemo_identity_key_invalid">Ungültiger IdentityKey für OMEMO-Gerät: %1$s.\nException: %2$s.</string>
     <string name="omemo_identity_key_missing">OMEMO IdentityKey für %1$s fehlt.\nFahren Sie mit dem Herunterladen vom Server fort.</string>
-    <string name="omemo_identity_keypairs_invalid">Ungültige IdentityKeyPairs für OMEMO-Gerät: %1$s.\nException:%2$s.</string>
+    <string name="omemo_identity_keypairs_invalid">Ungültige IdentityKeyPairs für OMEMO-Gerät: %1$s.\nException: %2$s.</string>
     <string name="omemo_init_failed_corrupted_omemoKey_exception">OMEMO-Manager konnte nicht gestartet werden, Verschlüsselung ist nicht aktiv. Starte bitte das Programm neu. Wenn der Fehler weiterhin besteht fahre mit dem Registrieren von OMEMO-Identitäten für das Gerät %1$s fort.\n\nException: %2$s.</string>
     <string name="omemo_init_failed_no_response">OMEMO-Manager konnte nicht gestartet werden. Die OMEMO-Verschlüsselung funktioniert möglicherweise nicht richtig: %1$s</string>
     <string name="omemo_init_failed_title">OMEMO-Manager-Initialisierung fehlgeschlagen</string>
@@ -806,13 +802,13 @@
     <string name="omemo_send_error">Das Senden der Nachricht ist fehlgeschlagen. Bitte versuchen Sie es erneut, nachdem alle Fehler behoben wurden: %1$s</string>
     <string name="omemo_menu_unauthenticated">OMEMO nicht-authentifiziert</string>
     <string name="omemo_menu_untrusted">OMEMO nicht-vertrauenswürdig</string>
-    <string name="omemo_purge_inactive_device_error">Fehler beim Entfernen des inaktiven OMEMO-Geräts für:%1$s.</string>
+    <string name="omemo_purge_inactive_device_error">Fehler beim Entfernen des inaktiven OMEMO-Geräts für: %1$s.</string>
 
     <!-- Account proxy settings -->
     <string name="settings_bosh_proxy">BOSH/Proxy konfiguration</string>
     <string name="settings_bosh_proxy_summary">Richten Sie die Verbindung über BOSH/Proxy für das Konto ein</string>
     <string name="bosh_proxy_url_null">Der Inhalt des BOSH-URL-Felds darf nicht leer sein</string>
-    <string name="bosh_proxy_host_port_null">Der Inhalt der Felder "Proxy-Host" und "Port" darf nicht leer sein</string>
+    <string name="bosh_proxy_host_port_null">Der Inhalt der Felder Proxy-Host und Port darf nicht leer sein</string>
     <string name="bosh_proxy_type">Proxy-Typ</string>
     <string name="bosh_proxy_url">BOSH URL:</string>
     <string name="bosh_proxy_use_http">Verwenden Sie den HTTP-Proxy</string>
@@ -851,7 +847,7 @@
 
     <!-- Settings -->
     <string name="commit_progress_message">Speichern von Kontoänderungen, bitte warten…</string>
-    <string name="commit_progress_title">"Übertrage Daten…"</string>
+    <string name="commit_progress_title">Übertrage Daten…</string>
     <string name="settings_not_set">(Nicht definiert)</string>
 
     <!-- Encoding settings -->
@@ -1171,8 +1167,8 @@
     <string name="crypto_fingerprint_status">Überprüft: %1$s</string>
     <string name="crypto_no_key_present">Kein Schlüssel vorhanden</string>
     <string name="crypto_fingerprint_copy">Fingerprint in Zwischenablage kopiert!</string>
-    <string name="crypto_omemo_distrust_messaging_stop">Stoppen von weiteren OMEMO-Nachrichten an Chatpartner:%1$s</string>
-    <string name="crypto_omemo_trust_messaging_resume">Fortsetzen der OMEMO-Nachrichten an Chatparnter:%1$s</string>
+    <string name="crypto_omemo_distrust_messaging_stop">Stoppen von weiteren OMEMO-Nachrichten an Chatpartner: %1$s</string>
+    <string name="crypto_omemo_trust_messaging_resume">Fortsetzen der OMEMO-Nachrichten an Chatparnter: %1$s</string>
 
     <!-- Language Translation settings -->
     <string name="translation">Sprachübersetzung</string>
@@ -1246,8 +1242,7 @@
     <string name="camera_permission_denied_feedback">Alle mit der Kamera verbundenen Aktivitäten sind erst verfügbar, wenn Sie die Berechtigungsanforderung erteilen</string>
 
     <string name="contacts_permission_denied_dialog_title">Kontaktberechtigungsanforderung</string>
-    <string name="contacts_permission_denied_feedback">Die Berechtigung für den Zugriff auf Kontakte ist erforderlich, um bei der Einrichtung der VoIP-Telefonanlage (VoIP-PBX) auf Telefonnummern zugreifen zu können.</string>
-
+    <string name="contacts_permission_denied_feedback">Die Zugriffsrechte für Kontakte sind für den Zugriff auf den Telefonstatus und die Anrufkonfiguration erforderlich</string>
     <string name="music_permission_denied_dialog_title">Bitte um Genehmigung für Musik und Audio</string>
     <string name="music_permission_denied_feedback">Auf die Medien-Audiodatei kann erst zugegriffen werden, wenn Sie der Berechtigungsanfrage stattgeben</string>
 

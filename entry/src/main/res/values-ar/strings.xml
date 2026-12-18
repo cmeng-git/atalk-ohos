@@ -224,7 +224,7 @@
     <string name="http_authorization_request">طلب تفويض HTTP</string>
     <string name="http_authorization_request_instruction">تفويض HTTP (%1$s) لـ %2$s\nرمز التحقق: %3$s\nهل تقبل هذا الطلب للحساب:\n%4$s؟\n\nتحقق من تطابق المعرف المعطى مع الموقع إذا كان متاحًا</string>
     <string name="app_libraries">يستخدم aTalk المكتبات الطرفية التالية: %1$s</string>
-    <string name="atalk_doap">يعمل برنامج aTalk بسلاسة مع جميع خوادم XMPP تقريبًا المتوفرة على الشبكة، ولا يحده سوى ميزات الخوادم المدعومة. راجع &lt;a href="https://xmpp.org/doap/atalk.doap">atalk.doap&lt;\a> للاطلاع على قائمة معايير XEP المدعومة، وهي معايير خاصة بعملاء XMPP.</string>
+    <string name="atalk_doap">يعمل برنامج aTalk بسلاسة مع جميع خوادم XMPP تقريبًا المتوفرة على الشبكة، ولا يحده سوى ميزات الخوادم المدعومة. راجع &lt;a href="https://xmpp.org/doap/atalk.doap"&gt;atalk.doap&lt;\a&gt; للاطلاع على قائمة معايير XEP المدعومة، وهي معايير خاصة بعملاء XMPP.</string>
     <string name="powered_by">مدعوم من atalk.org</string>
 
     <!-- PTT Chat -->
@@ -320,7 +320,7 @@
     <string name="history_erase_all">محو تاريخ الدردشة لجميع جهات الاتصال</string>
     <string name="history_purge_for_contact_warning">هل أنت متأكد من أنك تريد حذف جميع الرسائل المحددة لـ %1$s؟</string>
     <string name="history_purge_all_warning">هل أنت متأكد من أنك تريد حذف جميع الرسائل لجميع الكيانات؟</string>
-    <string name="history_purge_count">عدد سجلات التاريخ المتأثرة: %1$s</string>
+    <string name="history_purge_count">عدد سجلات التاريخ المحذوفة: %1$s</string>
     <string name="history_purge_error">خطأ في إزالة الرسائل المخزنة محليًا لـ %1$s.</string>
     <string name="history_purge_media">حذف الوسائط من هاتفي</string>
 
@@ -389,12 +389,12 @@
 
     <string name="address">العنوان</string>
     <string name="home">المنزل</string>
-        <string name="invalid_address">عنوان غير صالح: %1$s</string>
+    <string name="invalid_address">عنوان غير صالح: %1$s</string>
     <string name="join">الانضمام</string>
 
     <string name="join_automatically">الانضمام تلقائيًا</string>
     <string name="lmc_not_supported">لا يدعم المستلم خاصية تصحيح الرسالة الأخيرة</string>
-    <string name="last_seen">اليوم:%1$s</string>
+    <string name="last_seen">اليوم: %1$s</string>
     <string name="leave_chat_room">مغادرة غرفة الدردشة</string>
     <string name="locally_on_hold">في الانتظار محليًا</string>
     <string name="login_credential">بيانات تسجيل دخول المستخدم</string>
@@ -576,12 +576,12 @@
     <!-- Security certificates -->
     <string name="trust_always">الثقة دائمًا بهذه الشهادة</string>
     <string name="cert_dialog_title">التحقق من الشهادة</string>
-    <string name="cert_dialog_description"><html>لا يمكن لـ %1$s التحقق من هوية الخادم عند الاتصال بـ<br /><b>%2$s</b><br /><br />الشهادة غير موثوقة (شهادة موقعة ذاتيًا)، مما يعني أن هوية الخادم لا يمكن التحقق منها تلقائيًا.<br /><br />هل تريد المتابعة مع الاتصال لهذه الحالة فقط؟<br />لمزيد من الخيارات والمعلومات، انقر على عرض الشهادة.</html></string>
-    <string name="cert_dialog_description_no_host"><html>لا يمكن لـ %1$s التحقق من هوية شهادة الخادم.<br /><br />الشهادة غير موثوقة (شهادة موقعة ذاتيًا)، مما يعني أن هوية الخادم لا يمكن التحقق منها تلقائيًا.<br /><br />هل تريد المتابعة مع الاتصال لهذه الحالة فقط؟<br />لمزيد من الخيارات والمعلومات، انقر على عرض الشهادة.</html></string>
-    <string name="cert_dialog_client_description"><html>لا يمكن لـ %1$s التحقق من هوية العميل المتصل.<br /><br />الشهادة غير موثوقة (شهادة موقعة ذاتيًا)، مما يعني أن هوية العميل لا يمكن التحقق منها تلقائيًا.<br /><br />هل تريد المتابعة مع الاتصال لهذه الحالة فقط؟<br />لمزيد من الخيارات والمعلومات، انقر على عرض الشهادة.</html></string>
-    <string name="cert_dialog_peer_description"><html>لا يمكن لـ %1$s التحقق من هوية النظير %2$s.<br /><br />الشهادة غير موثوقة (شهادة موقعة ذاتيًا)، مما يعني أن هوية النظير لا يمكن التحقق منها تلقائيًا.<br /><br />هل تريد المتابعة مع الاتصال لهذه الحالة فقط؟<br />لمزيد من الخيارات والمعلومات، انقر على عرض الشهادة.</html></string>
+    <string name="cert_dialog_description">&lt;html&gt;لا يمكن لـ %1$s التحقق من هوية الخادم عند الاتصال بـ&lt;br/&gt;&lt;b&gt;%2$s&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;الشهادة غير موثوقة (شهادة موقعة ذاتيًا)، مما يعني أن هوية الخادم لا يمكن التحقق منها تلقائيًا.&lt;br/&gt;&lt;br/&gt;هل تريد المتابعة مع الاتصال لهذه الحالة فقط؟&lt;br/&gt;لمزيد من الخيارات والمعلومات، انقر على عرض الشهادة.&lt;/html&gt;</string>
+    <string name="cert_dialog_description_no_host">&lt;html&gt;لا يمكن لـ %1$s التحقق من هوية شهادة الخادم.&lt;br/&gt;&lt;br/&gt;الشهادة غير موثوقة (شهادة موقعة ذاتيًا)، مما يعني أن هوية الخادم لا يمكن التحقق منها تلقائيًا.&lt;br/&gt;&lt;br/&gt;هل تريد المتابعة مع الاتصال لهذه الحالة فقط؟&lt;br/&gt;لمزيد من الخيارات والمعلومات، انقر على عرض الشهادة.&lt;/html&gt;</string>
+    <string name="cert_dialog_client_description">&lt;html&gt;لا يمكن لـ %1$s التحقق من هوية العميل المتصل.&lt;br/&gt;&lt;br/&gt;الشهادة غير موثوقة (شهادة موقعة ذاتيًا)، مما يعني أن هوية العميل لا يمكن التحقق منها تلقائيًا.&lt;br/&gt;&lt;br/&gt;هل تريد المتابعة مع الاتصال لهذه الحالة فقط؟&lt;br/&gt;لمزيد من الخيارات والمعلومات، انقر على عرض الشهادة.&lt;/html&gt;</string>
+    <string name="cert_dialog_peer_description">&lt;html&gt;لا يمكن لـ %1$s التحقق من هوية النظير %2$s.&lt;br/&gt;&lt;br/&gt;الشهادة غير موثوقة (شهادة موقعة ذاتيًا)، مما يعني أن هوية النظير لا يمكن التحقق منها تلقائيًا.&lt;br/&gt;&lt;br/&gt;هل تريد المتابعة مع الاتصال لهذه الحالة فقط؟&lt;br/&gt;لمزيد من الخيارات والمعلومات، انقر على عرض الشهادة.&lt;/html&gt;</string>
     <string name="proceed">متابعة</string>
-    <string name="cert_info_issued_to"><b>صدرت لـ</b></string>
+    <string name="cert_info_issued_to">&lt;b&gt;صدرت لـ&lt;/b&gt;</string>
     <string name="cert_info_chain">سلسلة الشهادات:</string>
     <string name="cert_info_C">اسم الدولة:</string>
     <string name="cert_info_CN">الاسم الشائع:</string>
@@ -589,16 +589,16 @@
     <string name="cert_info_O">المنظمة:</string>
     <string name="cert_info_OU">الوحدة التنظيمية:</string>
     <string name="cert_info_ST">اسم الولاية أو المقاطعة:</string>
-    <string name="cert_info_issued_by"><b>صدرت من</b></string>
-    <string name="cert_info_validity"><b>الصلاحية</b></string>
+    <string name="cert_info_issued_by">&lt;b&gt;صدرت من&lt;/b&gt;</string>
+    <string name="cert_info_validity">&lt;b&gt;الصلاحية&lt;/b&gt;</string>
     <string name="cert_info_issued_on">صدرت في:</string>
     <string name="cert_info_expires_on">تنتهي في:</string>
-    <string name="cert_info_fingerprints"><b>بصمات الأصابع</b></string>
-    <string name="cert_info_details"><b>معلومات الشهادة</b></string>
+    <string name="cert_info_fingerprints">&lt;b&gt;بصمات الأصابع&lt;/b&gt;</string>
+    <string name="cert_info_details">&lt;b&gt;معلومات الشهادة&lt;/b&gt;</string>
     <string name="cert_info_SN">الرقم التسلسلي:</string>
     <string name="cert_info_version">الإصدار:</string>
     <string name="cert_info_sign_algo">خوارزمية التوقيع:</string>
-    <string name="cert_info_pubkey_info"><b>معلومات المفتاح العام</b></string>
+    <string name="cert_info_pubkey_info">&lt;b&gt;معلومات المفتاح العام&lt;/b&gt;</string>
     <string name="cert_info_algo">الخوارزمية:</string>
     <string name="cert_info_pubkey">المفتاح العام:</string>
     <string name="cert_info_key_bits">%1$s بت</string>
@@ -642,7 +642,7 @@
     <string name="update_up_to_date">الإصدار المثبت حاليًا: (%1$s-%2$s) محدث. الإصدار المتوفر عبر الإنترنت: (%3$s-%4$s).</string>
     <string name="update_new_version_none">لا يوجد إصدار جديد</string>
     <string name="update_install_update">تثبيت التحديثات</string>
-    <string name="update_download_failed">فشل تنزيل التحديث الجديد (%s)!</string>
+    <string name="update_download_failed">فشل تنزيل التحديث الجديد (%1$s)!</string>
     <string name="update_version_invalid">التطبيق المُنزّل لا يتطابق؛ الفعلي: %1$s (%2$s)</string>
     <string name="update_new_version_available">يتوفر إصدار برمجي جديد (%1$s).</string>
 
@@ -735,14 +735,14 @@
     <string name="media_configform_audio_device_config_changed">تم تغيير تكوين جهاز الصوت</string>
     <string name="media_configform_audio_device_config_management_click">انقر هنا لإدارة الأجهزة</string>
     <string name="media_configform_preview">معاينة</string>
-    <string name="media_security_checksum_mismatch"><html>عدم تطابق مجموع التحقق لحزمة ZRTP الداخلية.<br />إذا رأيت هذه الرسالة كثيرًا، فقد يعني ذلك هجومًا لرفض الخدمة!</html></string>
-    <string name="media_security_data_send_failed"><html>فشل إرسال بيانات التشفير. اتصال بيانات الإنترنت أو النظير معطل.<br /><b>مكالمتك غير آمنة</b><br />رمز الخطأ: %1$s</html></string>
-    <string name="imedia_security_retry_rate_exceeded"><html>عدد المحاولات أثناء التفاوض على الأمان مرتفع جدًا. قد يعني ذلك أن الطرف الآخر يعاني من مشاكل في الاتصال بالإنترنت.<br /><b>مكالمتك غير آمنة</b><br />رمز الخطأ: %1$s</html></string>
-    <string name="media_security_internal_protocol_error"><html>حدث خطأ بروتوكول داخلي.<br /><b>مكالمتك غير آمنة</b><br />رمز الخطأ: %1$s</html></string>
-    <string name="media_security_warning_no_rs_match"><html>لا يوجد سر مشترك محتفظ به متاح.<br /><b>يُوصى بالتحقق من SAS</b></html></string>
-    <string name="media_security_warning_no_expected_rs_match"><html>السر المشترك المتوقع مفقود.<br /><b>التحقق من SAS مطلوب</b><br />إذا لم تتطابق رموز SAS، قم بإنهاء المكالمة وحاول مرة أخرى</html></string>
-    <string name="media_security_zrtp_generic_message"><html>تم اكتشاف مشكلة ZRTP خط她. <br /><b>مكالمتك غير آمنة</b><br />رمز الخطأ: %1$s</html></string>
-    <string name="media_security_zrtp_handshake_timeout">المكالمة غير آمنة؛ انتهت مهلة مصافحة RTP: %s</string>
+    <string name="media_security_checksum_mismatch">&lt;html&gt;عدم تطابق مجموع التحقق لحزمة ZRTP الداخلية.&lt;br/&gt;إذا رأيت هذه الرسالة كثيرًا، فقد يعني ذلك هجومًا لرفض الخدمة!&lt;/html&gt;</string>
+    <string name="media_security_data_send_failed">&lt;html&gt;فشل إرسال بيانات التشفير. اتصال بيانات الإنترنت أو النظير معطل.&lt;br/&gt;&lt;b&gt;مكالمتك غير آمنة&lt;/b&gt;&lt;br/&gt;رمز الخطأ: %1$s&lt;/html&gt;</string>
+    <string name="imedia_security_retry_rate_exceeded">&lt;html&gt;عدد المحاولات أثناء التفاوض على الأمان مرتفع جدًا. قد يعني ذلك أن الطرف الآخر يعاني من مشاكل في الاتصال بالإنترنت.&lt;br/&gt;&lt;b&gt;مكالمتك غير آمنة&lt;/b&gt;&lt;br/&gt;رمز الخطأ: %1$s&lt;/html&gt;</string>
+    <string name="media_security_internal_protocol_error">&lt;html&gt;حدث خطأ بروتوكول داخلي.&lt;br/&gt;&lt;b&gt;مكالمتك غير آمنة&lt;/b&gt;&lt;br/&gt;رمز الخطأ: %1$s&lt;/html&gt;</string>
+    <string name="media_security_warning_no_rs_match">&lt;html&gt;لا يوجد سر مشترك محتفظ به متاح.&lt;br/&gt;&lt;b&gt;يُوصى بالتحقق من SAS&lt;/b&gt;&lt;/html&gt;</string>
+    <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;السر المشترك المتوقع مفقود.&lt;br/&gt;&lt;b&gt;التحقق من SAS مطلوب&lt;/b&gt;&lt;br/&gt;إذا لم تتطابق رموز SAS، قم بإنهاء المكالمة وحاول مرة أخرى&lt;/html&gt;</string>
+    <string name="media_security_zrtp_generic_message">&lt;html&gt;تم اكتشاف مشكلة ZRTP خط她. &lt;br/&gt;&lt;b&gt;مكالمتك غير آمنة&lt;/b&gt;&lt;br/&gt;رمز الخطأ: %1$s&lt;/html&gt;</string>
+    <string name="media_security_zrtp_handshake_timeout">المكالمة غير آمنة؛ انتهت مهلة مصافحة RTP: s$1%</string>
 
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">انتهى تشفير المكالمة: %1$s</string>
@@ -906,7 +906,7 @@
     <string name="jbr_user_name_password">اسم المستخدم وكلمة المرور</string>
 
     <!-- Telephony -->
-    <string name="contact_phone">اسم الاتصال/الهاتف/Jid</string>
+    <string name="contact_phone">اسم الاتصال/الهاتف/Ji</string>
     <string name="call_via">الاتصال عبر:</string>
     <string name="contact_phone_empty">لا يمكن أن يكون رقم هاتف الاتصال فارغًا!</string>
     <string name="recipient_error_non_ascii">الأحرف الخاصة غير مدعومة حاليًا!</string>
@@ -1204,8 +1204,7 @@
     <string name="camera_permission_denied_feedback">جميع الأنشطة المرتبطة بالكاميرا لن تكون متاحة حتى تمنح إذن الكاميرا</string>
 
     <string name="contacts_permission_denied_dialog_title">طلب إذن جهات الاتصال</string>
-    <string name="contacts_permission_denied_feedback">يلزم الحصول على إذن الوصول إلى جهات الاتصال للتمكن من الوصول إلى أرقام الهواتف في إعدادات نظام الهاتف عبر بروتوكول الإنترنت (VoIP-PBX).</string>
-
+    <string name="contacts_permission_denied_feedback">(VoIP-PBX) إذن جهات الاتصال مطلوب للوصول إلى حالة الهاتف وإعداد المكالمات</string>
     <string name="music_permission_denied_dialog_title">طلب إذن الموسيقى والصوت</string>
     <string name="music_permission_denied_feedback">ملفات الصوت الوسائط لن تكون متاحة حتى تمنح إذن الوصول</string>
 

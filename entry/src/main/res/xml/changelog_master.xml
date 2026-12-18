@@ -5,10 +5,19 @@
      Don't edit the changelog_<name>_branch.xml files in the gh-pages branch.
      They are automatically updated with "ant bump-version".
 -->
-
 <changelog>
-    <release version="1.10.000 (12/11/2026)" versioncode="110000">
+    <release version="1.02.100 (12/18/2026)" versioncode="102100">
         <change>Please read &lt;a href='https://cmeng-git.github.io/atalk/faq.html#ui_01'&gt;aTalk UI design &amp; Implementation&lt;/a&gt; before using aTalk.</change>
+        <change>Need to enable obfuscate in R8 App Optimization for aTalk; enforced by android policy.</change>
+        <change>Improve camera device handling: Uncaught Runtime Exceptions, State &amp; Synchronization Race Conditions, Improper Callback Cleanup and Guarded Cleanup Logic.</change>
+        <change>Fix null source error when dispatching CallEvent: Added Safeguards in ActiveCallsRepository, and Safety Check in AbstractOperationSetBasicTelephony.</change>
+        <change>Fix FileNotFoundException in MediaPlayer: No content provider in malformed wav file Id.</change>
+        <change>Update various String.xml per pull request.</change>
+        <change>Bug fixes and enhancements.</change>
+    </release>
+
+
+    <release version="1.02.000 (12/11/2026)" versioncode="102000">
         <change>Fix "Chatroom info change" crashes on access; context not initialize and missing newInstance() function.</change>
         <change>Enable R8 App Optimization, enforced by Google Play Store. Current poor optimization implementation causes most aTalk features to fail. Required aTalk source changes and 100% retesting of every aTalk features.</change>
         <change>Avoid use of getIdentifier(), getI18NString(), and fix incorrect string Id access; shrinkResources option does not take care their usages.</change>

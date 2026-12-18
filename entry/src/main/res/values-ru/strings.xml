@@ -50,17 +50,17 @@
     <string name="captcha_wait_timeout">%1$s тайм-аут вызова капчи чат-комнаты;\nпожалуйста, присоединитесь к чат-комнате и попробуйте снова.</string>
 
     <string name="choose_network">Выберите сеть</string>
-        <string name="encrypt_choices">Способы шифрования</string>
+    <string name="encrypt_choices">Способы шифрования</string>
     <string name="encrypt_unencrypted">Незашифрованно</string>
-        <string name="notification_setting">Настройки уведомлений…</string>
+    <string name="notification_setting">Настройки уведомлений…</string>
     <string name="open_file_no_application">Не найдено приложения для открытия файла</string>
     <string name="password">Пароль</string>
     <string name="password_change_on_server_failed">Смена пароля на сервере не удалась:\n%1$s</string>
     <string name="password_change_on_server_successful">Смена пароля на сервере прошла успешно!</string>
     <string name="password_">Пароль:</string>
-        <string name="call_info">Информация о вызове</string>
-    <string name="call_info_zrtp">"Вызов информации ZRTP</string>
-        <string name="save_password">Сохранить пароль</string>
+    <string name="call_info">Информация о вызове</string>
+    <string name="call_info_zrtp">Вызов информации ZRTP</string>
+    <string name="save_password">Сохранить пароль</string>
     <string name="system_settings">Настройки…</string>
     <string name="username_hint">username@example.com</string>
     <string name="username_">Имя пользователя:</string>
@@ -89,9 +89,9 @@
     <string name="retract">Отозвать</string>
     <string name="retract_menu">Отозвать сообщение</string>
     <string name="retract_message_prompt">Вы уверены, что хотите отозвать все выбранные исходящие сообщения из %1$s?</string>
-    <string name="retract_not_supported">Получатель не поддерживает отзыв сообщения.</string>
+    <string name="retract_not_supported">У получателя не поддерживается удаление сообщений</string>
     <string name="retract_own">Вы удалили это сообщение</string>
-    <string name="retract_remote">Это сообщение было удалено.</string>
+    <string name="retract_remote">Это сообщение было удалено</string>
     <string name="select_all">Выбрать все</string>
     <string name="subject">Тема</string>
 
@@ -116,7 +116,7 @@
     <string name="add">Добавить</string>
     <string name="add_contact">Добавить контакт</string>
     <string name="add_contact_to_list">Добавить %1$s в список контактов</string>
-        <string name="add_contact_failed">Не удалось добавить контакт с id: %1$s</string>
+    <string name="add_contact_failed">Не удалось добавить контакт с id: %1$s</string>
     <string name="add_contact_error">Добавить ошибку контакта</string>
     <string name="add_contact_error_exist">Контакт %1$s уже существует в вашем списке контактов.</string>
     <string name="add_contact_error_network">Сервер не ответил на наш запрос, добавив контакт с jid: %1$s.</string>
@@ -127,13 +127,13 @@
     <string name="add_group_error_network">Не удалось добавить группу с именем: %1$s. Проблема возникла из-за сбоя сети. Проверьте сетевое подключение и повторите попытку.</string>
     <string name="add_group_failed">Не удалось добавить группу с именем: %1$s.</string>
     <string name="add_group_error_empty_name">Имя группы не должно быть пустым.</string>
-        <string name="add_group_name">Введите имя группы</string>
+    <string name="add_group_name">Введите имя группы</string>
     <string name="answer">Ответ…</string>
     <string name="apply">Применить</string>
     <string name="apply_changes">Применение изменений учётной записи (~60с) …</string>
     <string name="at">в</string>
     <string name="authentication_failed">Ошибка аутентификации для %1$s. Введённый пароль недействителен.</string>
-        <string name="authentication_requested_by_server">Сервер %1$s запросил вашу аутентификацию.</string>
+    <string name="authentication_requested_by_server">Сервер %1$s запросил вашу аутентификацию.</string>
     <string name="authentication_title">%1$s аутентификация</string>
     <string name="authorize">Авторизовать</string>
     <string name="authorization_accepted">контакт принял ваш запрос авторизации.</string>
@@ -149,7 +149,7 @@
     <string name="call_audio">Аудиозвонок</string>
     <string name="call_answered">%1$s ответил на звонок.</string>
     <string name="call_disable_on_fault">aTalk не удалось инициализировать %1$s\nЗвонки будут отключены.\n%2$s</string>
-    <string name="call_ended">Звонок завершился</string>
+    <string name="call_ended">Звонок закончен</string>
     <string name="call_ended_by_remote">Абонент завершил звонок: %1$s</string>
     <string name="call_error">Отдалённая сторона возвращает ошибку: %1$s</string>
     <string name="call_failed">Не удалось выполнить вызов</string>
@@ -249,7 +249,7 @@
     <string name="http_authorization_request">HTTP-запрос авторизации</string>
     <string name="http_authorization_request_instruction">HTTP (%1$s) Авторизация для %2$s\nКод проверки: %3$s\nПринимаете ли вы этот запрос для учётной записи:\n%4$s?\n\nПроверьте, соответствует ли данный идентификатор сайту, если он доступен</string>
     <string name="app_libraries">aTalk использует следующие сторонние библиотеки: %1$s</string>
-    <string name="atalk_doap">aTalk бесперебойно работает практически со всеми доступными в сети XMPP-серверами, ограничиваясь лишь поддерживаемыми функциями серверов. См. &lt;a href="https://xmpp.org/doap/atalk.doap">atalk.doap&lt;/a> для списка поддерживаемых XEP-стандартов для XMPP-клиентов.</string>
+    <string name="atalk_doap">aTalk бесперебойно работает практически со всеми доступными в сети XMPP-серверами, ограничиваясь лишь поддерживаемыми функциями серверов. См. &lt;a href="https://xmpp.org/doap/atalk.doap"&gt;atalk.doap&lt;/a&gt; для списка поддерживаемых XEP-стандартов для XMPP-клиентов.</string>
     <string name="powered_by">Работает на atalk.org</string>
 
     <!-- PTT Chat -->
@@ -345,7 +345,7 @@
     <string name="history_erase_all">Удалить все истории чатов контактов</string>
     <string name="history_purge_for_contact_warning">Вы уверены, что хотите удалить все выбранные сообщения для %1$s?</string>
     <string name="history_purge_all_warning">Вы действительно хотите очистить все сообщения отовсюду?</string>
-    <string name="history_purge_count">Количество затронутых исторических записей: %1$s</string>
+    <string name="history_purge_count">Количество удалённых записей истории: %1$s</string>
     <string name="history_purge_error">Ошибка удаления локально сохранённых сообщений для %1$s.</string>
     <string name="history_purge_media">Удалить медиа с моего телефона</string>
 
@@ -414,12 +414,12 @@
 
     <string name="address">Адрес</string>
     <string name="home">Главная</string>
-        <string name="invalid_address">Недействительный адрес: %1$s</string>
+    <string name="invalid_address">Недействительный адрес: %1$s</string>
     <string name="join">Присоединиться</string>
 
     <string name="join_automatically">Автоматически присоединяться</string>
-    <string name="lmc_not_supported">Получатель не поддерживает функцию исправления последнего сообщения.</string>
-    <string name="last_seen">сегодня:%1$s</string>
+    <string name="lmc_not_supported">У получателя не поддерживается исправление последнего сообщения</string>
+    <string name="last_seen">Сегодня: %1$s</string>
     <string name="leave_chat_room">Покинуть чат-комнату</string>
     <string name="locally_on_hold">Локально в режиме ожидания</string>
     <string name="login_credential">Учётные данные пользователя</string>
@@ -446,7 +446,7 @@
     <string name="network_assert_error">Поставщик Jabber должен быть подписан, прежде чем сможет общаться.</string>
     <string name="no">Нет</string>
     <string name="not_authorized">Не разрешено</string>
-    <string name="not_authorized_hint">Вы не авторизованы для доступа к серверу. Проверьте настройки учётной записи, пароль или включите регистрацию IB и повторите попытку:\n%1$s</string>
+    <string name="not_authorized_hint">Вам не разрешён доступ к серверу. Проверьте настройки учётной записи, пароль или включите регистрацию IB и повторите попытку:\n%1$s</string>
     <string name="offline">Не в сети</string>
     <string name="ok">OK</string>
     <string name="online">В сети</string>
@@ -458,7 +458,7 @@
     <string name="submit">Отправить</string>
     <string name="user_login">Пожалуйста, войдите</string>
     <string name="work">Работа</string>
-    <string name="xmpp_connection_error">Проблема с обнаружением при подключении XMPP:\n%1$s"</string>
+    <string name="xmpp_connection_error">Проблема с обнаружением при подключении XMPP:\n%1$s</string>
 
     <!-- Call -->
     <string name="btn_video_tooltip">Переключить видео</string>
@@ -610,9 +610,9 @@
     <string name="cert_dialog_client_description">&lt;html&gt;%1$s не может проверить идентичность соединительного клиента. &lt;br/&gt;
 		&lt;br/&gt;Сертификату не доверяют (самозаверяющий сертификат), что означает, что клиентский идентификация не может быть автоматически проверена.
 		&lt;br/&gt;&lt;br/&gt; Продолжить подключение только для этого экземпляра? &lt;br/&gt; Для получения дополнительной информации и информации нажмите «Показать сертификат».&lt;/html&gt;</string>
-    <string name="cert_dialog_peer_description"><html>%1$s не может проверить идентичность контакта %2$s. <br/><br/> Сертификат не доверен (самозаверяный сертификат), что означает, что идентификация контакта не может быть автоматически проверена. <br/><br/> Продолжить подключение только для этого сервера? <br/> Для получения дополнительной информации и информации нажмите «Показать сертификат». </html></string>
+    <string name="cert_dialog_peer_description">&lt;html&gt;%1$s не может проверить идентичность контакта %2$s. &lt;br/&gt;&lt;br/&gt; Сертификат не доверен (самозаверяный сертификат), что означает, что идентификация контакта не может быть автоматически проверена. &lt;br/&gt;&lt;br/&gt; Продолжить подключение только для этого сервера? &lt;br/&gt; Для получения дополнительной информации и информации нажмите «Показать сертификат». &lt;/html&gt;</string>
     <string name="proceed">Продолжить</string>
-    <string name="cert_info_issued_to"><b>Выдан для</b></string>
+    <string name="cert_info_issued_to">&lt;b&gt;Выдан для&lt;/b&gt;</string>
     <string name="cert_info_chain">Цепочка сертификатов:</string>
     <string name="cert_info_C">Название страны:</string>
     <string name="cert_info_CN">Общее имя:</string>
@@ -620,16 +620,16 @@
     <string name="cert_info_O">Организация:</string>
     <string name="cert_info_OU">Организационное подразделение:</string>
     <string name="cert_info_ST">Название штата или провинции:</string>
-    <string name="cert_info_issued_by"><b>Выдано от</b></string>
-    <string name="cert_info_validity"><b>Достоверность</b></string>
+    <string name="cert_info_issued_by">&lt;b&gt;Выдано от&lt;/b&gt;</string>
+    <string name="cert_info_validity">&lt;b&gt;Достоверность&lt;/b&gt;</string>
     <string name="cert_info_issued_on">Выпущено в:</string>
     <string name="cert_info_expires_on">Срок действия:</string>
-    <string name="cert_info_fingerprints"><b>Отпечатки</b></string>
-    <string name="cert_info_details"><b>Информация о сертификате</b></string>
+    <string name="cert_info_fingerprints">&lt;b&gt;Отпечатки&lt;/b&gt;</string>
+    <string name="cert_info_details">&lt;b&gt;Информация о сертификате&lt;/b&gt;</string>
     <string name="cert_info_SN">Серийный номер:</string>
     <string name="cert_info_version">Версия:</string>
     <string name="cert_info_sign_algo">Алгоритм подписи:</string>
-    <string name="cert_info_pubkey_info"><b>Информация публичного ключа</b></string>
+    <string name="cert_info_pubkey_info">&lt;b&gt;Информация публичного ключа&lt;/b&gt;</string>
     <string name="cert_info_algo">Алгоритм:</string>
     <string name="cert_info_pubkey">Публичный ключ:</string>
     <string name="cert_info_key_bits">%1$s битов</string>
@@ -673,7 +673,7 @@
     <string name="update_up_to_date">Ваша текущая установленная версия: (%1$s-%2$s) обновлена. Доступная новая версия: (%3$s-%4$s).</string>
     <string name="update_new_version_none">Нет новой версии</string>
     <string name="update_install_update">Установить обновления</string>
-    <string name="update_download_failed">Не удалось загрузить новое обновление (%s)!</string>
+    <string name="update_download_failed">Не удалось скачать обновление (%1$s)!</string>
     <string name="update_version_invalid">Загруженный apk не соответствует; действительный: %1$s (%2$s)</string>
     <string name="update_new_version_available">Доступна новая версия программного обеспечения (%1$s).</string>
 
@@ -769,12 +769,11 @@
     <string name="media_security_checksum_mismatch">&lt;html&gt;Внутренняя несоответствие контрольной суммы пакета ZRTP. &lt;br/&gt;Если вы часто видите это сообщение, это может означать атаку отказа в обслуживании! &lt;/html&gt;</string>
     <string name="media_security_data_send_failed">&lt;html&gt;Не удалось отправить данные шифрования. Интернет-соединение для передачи данных или одноранговое соединение отключено. &lt;br/&gt;&lt;b&gt;Ваш вызов не является безопасным &lt;/b&gt;&lt;br/&gt;Код ошибки: %1$s &lt;/html&gt;</string>
     <string name="imedia_security_retry_rate_exceeded">&lt;html&gt;Слишком много попыток во время переговоров по безопасности. Это может означать, что у другой стороны проблемы с подключением к Интернету. &lt;br/&gt;&lt;b&gt;Ваш вызов не является безопасным &lt;/b&gt;&lt;br/&gt;Код ошибки: %1$s &lt;/html&gt;</string>
-    <string name="media_security_internal_protocol_error"><html>Произошла ошибка внутреннего протокола. <br/><b>Ваш вызов не защищён </b><br/>Код ошибки: %1$s </html></string>
-    <string name="media_security_warning_no_rs_match"><html>Недоступен сохранённый общий секрет. <br/><b>Рекомендуется проверка SAS </b></html></string>
-    <string name="media_security_warning_no_expected_rs_match"><html>Отсутствует ожидаемый сохранённый общий секрет. <br/><b>Требуется проверка SAS </b><br/>Если коды SAS не совпадают, то зависание и повторите попытку </html></string>
-    <string name="media_security_zrtp_generic_message"><html>Была обнаружена серьёзная проблема ZRTP. <br/><b>Ваш вызов не является безопасным </b><br/>Код ошибки : %1$s </html></string>
-    <string name="media_security_zrtp_handshake_timeout">вызов не является безопасным; Время ожидания рукопожатия RTP:%1$s</string>
-
+    <string name="media_security_internal_protocol_error">&lt;html&gt;Произошла ошибка внутреннего протокола. &lt;br/&gt;&lt;b&gt;Ваш вызов не защищён &lt;/b&gt;&lt;br/&gt;Код ошибки: %1$s &lt;/html&gt;</string>
+    <string name="media_security_warning_no_rs_match">&lt;html&gt;Недоступен сохранённый общий секрет. &lt;br/&gt;&lt;b&gt;Рекомендуется проверка SAS &lt;/b&gt;&lt;/html&gt;</string>
+    <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Отсутствует ожидаемый сохранённый общий секрет. &lt;br/&gt;&lt;b&gt;Требуется проверка SAS &lt;/b&gt;&lt;br/&gt;Если коды SAS не совпадают, то зависание и повторите попытку &lt;/html&gt;</string>
+    <string name="media_security_zrtp_generic_message">&lt;html&gt;Была обнаружена серьёзная проблема ZRTP. &lt;br/&gt;&lt;b&gt;Ваш вызов не является безопасным &lt;/b&gt;&lt;br/&gt;Код ошибки : %1$s &lt;/html&gt;</string>
+    <string name="media_security_zrtp_handshake_timeout">Вызов не безопасен; Время ожидания рукопожатия RTP: %1$s</string>
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">Шифрование звонка закончилось: %1$s</string>
 
@@ -788,8 +787,7 @@
     <string name="omemo_identity_key_invalid">Недопустимый IdentityKey для omemoDevice: %1$s.\nException: %2$s.</string>
     <string name="omemo_identity_key_missing">OMEMO IdentityKey для %1$s отсутствует.\nПродолжить загрузку с сервера.</string>
     <string name="omemo_identity_keypairs_invalid">Недопустимый IdentityKeyPairs для omemoDevice: %1$s.\nException: %2$s.</string>
-    <string name="omemo_init_failed_corrupted_omemoKey_exception">Инициализировать OmemoManager не удалось, и omemo обмен сообщениями не работает. Если проблема сохраняется
-        после перезагрузки, перейдите к разделу «Зарегистрировать идентификаторы OMEMO» для отказавшего omomoDevice: %1$s.\n\nException: %2$s.</string>
+    <string name="omemo_init_failed_corrupted_omemoKey_exception">Инициализировать OmemoManager не удалось, и omemo обмен сообщениями не работает. Если проблема сохраняется после перезагрузки, перейдите к разделу «Зарегистрировать идентификаторы OMEMO» для отказавшего omomoDevice: %1$s.\n\nException: %2$s.</string>
     <string name="omemo_init_failed_no_response">Инициализировать OmemoManager не удалось, и omemo обмен сообщениями может не работать должным образом: %1$s</string>
     <string name="omemo_init_failed_title">Ошибка initemoManager</string>
     <string name="omemo_menu_authenticated">OMEMO аутентифицировано</string>
@@ -1174,7 +1172,7 @@
     <string name="translation_sent_disable">Перевод отправить отключить</string>
     <string name="translation_sent_enable">Включить отправку перевода</string>
     <string name="translation_server_apikey">Ключ API сервера перевода</string>
-    <string name="translation_server_apikey_hint">Вводить только при наличии соответствующей информации.</string>
+    <string name="translation_server_apikey_hint">Введите только если требуется</string>
     <string name="translation_server">URL сервера перевода</string>
 
     <!-- Advanced settings category -->
@@ -1237,7 +1235,7 @@
     <string name="camera_permission_denied_feedback">все связанные с камерой действия не будут доступны, пока вы не предоставите запрос на разрешение</string>
 
     <string name="contacts_permission_denied_dialog_title">Запрос на доступ к контактам</string>
-    <string name="contacts_permission_denied_feedback">A permissão de acesso aos contactos é necessária para aceder aos números de telefone na configuração de telefonia VoIP-PBX.</string>
+    <string name="contacts_permission_denied_feedback">Требуется разрешение для доступа к телефону и настройки вызова</string>
 
     <string name="music_permission_denied_dialog_title">Запрос разрешения на музыку и аудио</string>
     <string name="music_permission_denied_feedback">Мультимедийный аудиофайл недоступен, пока вы не предоставите разрешение</string>

@@ -52,16 +52,16 @@
     <string name="choose_network">Pilih jaringan</string>
     <string name="encrypt_choices">Enkripsikan Pilihan</string>
     <string name="encrypt_unencrypted">Tidak terenkripsi</string>
-    <string name="notification_setting">Pengaturan pemberitahuan&#8230;</string>
+    <string name="notification_setting">Pengaturan pemberitahuan…</string>
     <string name="open_file_no_application">Tidak ada yang menambahkan aplikasi untuk perangkat lunak untuk arsip</string>
     <string name="password">kata sandi</string>
     <string name="password_change_on_server_failed">Perubahan kata sandi di server gagal:\n%1$s</string>
     <string name="password_change_on_server_successful">Perubahan kata sandi di server berhasil!</string>
     <string name="password_">Kata Sandi:</string>
     <string name="call_info">Info panggilan</string>
-    <string name="call_info_zrtp">"Panggil info ZRTP</string>
+    <string name="call_info_zrtp">Panggil info ZRTP</string>
     <string name="save_password">Simpan kata sandi</string>
-    <string name="system_settings">Pengaturan&#8230;</string>
+    <string name="system_settings">Pengaturan…</string>
     <string name="username_hint">namapengguna@contoh.com</string>
     <string name="username_">Nama pengguna:</string>
 
@@ -71,9 +71,9 @@
     <string name="call_max_transfer">Maksimal 2 panggilan diperbolehkan untuk transfer panggilan yang dihadiri!</string>
     <string name="call_transfer_call">Transfer panggilan</string>
     <string name="call_transfer">Transfer</string>
-    <string name="call_transfer_failed">Gagal melanjutkan transfer panggilan: %1$s &#8674; %2$s\n%3$s</string>
+    <string name="call_transfer_failed">Gagal melanjutkan transfer panggilan: %1$s ⇢ %2$s\n%3$s</string>
     <string name="call_transfer_hint">Pilih nama kontak yang ingin Anda transfer, lalu klik Transfer.</string>
-    <string name="call_transfer_msg">%1$s panggilan ditransfer ke %2$s</string>
+    <string name="call_transfer_msg">%1$s panggilan ditransfer ke… %2$s</string>
 
     <string name="attach_picture">Gambar</string>
     <string name="attach_take_picture">Ambil gambar</string>
@@ -111,7 +111,7 @@
     <string name="accept">Terima</string>
     <string name="account">Akun</string>
     <string name="account_me">Saya</string>
-    <string name="account_settings">Pengaturan akun&#8230;</string>
+    <string name="account_settings">Pengaturan akun…</string>
     <string name="account_unregistered">%1$s tidak terdaftar</string>
     <string name="add">Tambah</string>
     <string name="add_contact">Tambah kontak</string>
@@ -128,9 +128,9 @@
     <string name="add_group_failed">Gagal menambahkan grup dengan nama: %1$s.</string>
     <string name="add_group_error_empty_name">Nama grup tidak boleh kosong.</string>
     <string name="add_group_name">Masukkan nama grup</string>
-    <string name="answer">Jawab&#8230;</string>
+    <string name="answer">Jawab…</string>
     <string name="apply">Terapkan</string>
-    <string name="apply_changes">Menerapkan perubahan akun (~60S) &#8230;</string>
+    <string name="apply_changes">Menerapkan perubahan akun (~60S) …</string>
     <string name="at">di</string>
     <string name="authentication_failed">Autentikasi gagal untuk %1$s. Kata sandi yang Anda masukkan tidak sah.</string>
     <string name="authentication_requested_by_server">Server %1$s telah meminta otentikasi Anda.</string>
@@ -180,8 +180,8 @@
     <string name="reason">Alasan:</string>
     <string name="set">Set</string>
     <string name="share">Bagikan…</string>
-    <string name="share_text">Bagikan teks&#8230;</string>
-    <string name="share_file">Bagikan file&#8230;</string>
+    <string name="share_text">Bagikan teks…</string>
+    <string name="share_file">Bagikan file…</string>
     <string name="snooze">Tunda</string>
 
     <!-- ExoPlayer -->
@@ -208,14 +208,13 @@
     <string name="chatroom_required_password">Ruang obrolan %1$s telah meminta kata sandi.</string>
     <string name="chatroom_status_disable">Nonaktifkan Status Kamar</string>
     <string name="chatroom_status_enable">Aktifkan Status Kamar</string>
-    <string name="chatroom_subject_changed">Subjek kamar berubah: \'%1$s\' => \'%2$s\'</string>
+    <string name="chatroom_subject_changed">Subjek kamar berubah: \'%1$s\' =&gt; \'%2$s\'</string>
     <string name="close_all_active_chats">Tutup semua obrolan aktif</string>
     <string name="close_current_chat">Tutup sesi obrolan saat ini</string>
     <string name="connected">Terhubung</string>
     <string name="connecting_">Menghubungkan %1$s</string>
     <string name="connecting_status">Menghubungkan…</string>
-    <string name="connection_failed_message">Gagal login koneksi akun: Nama pengguna: %1$s\n
-        Nama server: %2$s\nSilakan periksa koneksi jaringan Anda ATAU hubungi administrator jaringan Anda untuk informasi lebih lanjut.</string>
+    <string name="connection_failed_message">Gagal login koneksi akun: Nama pengguna: %1$s\n Nama server: %2$s\nSilakan periksa koneksi jaringan Anda ATAU hubungi administrator jaringan Anda untuk informasi lebih lanjut.</string>
     <string name="connecting">Menghubungkan</string>
     <string name="contact_active">** %1$s aktif dalam sesi obrolan</string>
     <string name="contact_composing">** %1$s sedang menulis pesan</string>
@@ -234,7 +233,7 @@
 
     <string name="create">Buat</string>
     <string name="create_call_failed">Gagal membuat panggilan.</string>
-    <string name="create_group">Bikin grup&#8230;</string>
+    <string name="create_group">Bikin grup…</string>
     <string name="create_group_name_invalid">Nama grup tidak betul: %1$s</string>
     <string name="create_group_name">Pada bidang di bawah, masukkan nama grup yang ingin Anda buat.</string>
 
@@ -250,7 +249,7 @@
     <string name="http_authorization_request">Permintaan Otorisasi HTTP</string>
     <string name="http_authorization_request_instruction">HTTP (%1$s) Otorisasi untuk %2$s\nKode validasi: %3$s\nApakah Anda menerima permintaan akun ini:\n%4$s?\n\nVerifikasi situs pencocokan ID yang diberikan jika tersedia</string>
     <string name="app_libraries">aTalk menggunakan pustaka pihak ketiga berikut: %1$s</string>
-    <string name="atalk_doap">aTalk bekerja dengan lancar dengan hampir semua server XMPP yang tersedia di jaringan, hanya dibatasi oleh fitur server yang didukung. Lihat &lt;a href="https://xmpp.org/doap/atalk.doap">atalk.doap&lt;/a> untuk daftar XEP yang didukung, standar untuk klien XMPP.</string>
+    <string name="atalk_doap">aTalk bekerja dengan lancar dengan hampir semua server XMPP yang tersedia di jaringan, hanya dibatasi oleh fitur server yang didukung. Lihat &lt;a href="https://xmpp.org/doap/atalk.doap"&gt;atalk.doap&lt;/a&gt; untuk daftar XEP yang didukung, standar untuk klien XMPP.</string>
     <string name="powered_by">Didukung oleh atalk.org</string>
 
     <!-- PTT Chat -->
@@ -283,7 +282,7 @@
     <string name="purge_debug_log">Bersihkan Fail Log Debug aTalk</string>
     <string name="purge_sql_db">Bersihkan aTalk SQL DataBase - Bahaya!</string>
     <string name="refresh_apply">Terapkan</string>
-    <string name="refresh_store">Segarkan toko tetap&#8230;</string>
+    <string name="refresh_store">Segarkan toko tetap…</string>
     <string name="refresh_store_avatar">XEP-0084/XEP-0153: Avatar</string>
     <string name="refresh_store_caps">XEP-0115: Kemampuan Entitas</string>
     <string name="refresh_store_disc_info">XEP-0030: Penemuan Layanan</string>
@@ -318,7 +317,7 @@
     <string name="file_sending_to">Mengirim fail ke %1$s</string>
     <string name="file_transfer_accepted">Fail transfer telah diterima</string>
     <string name="file_transfer_canceled">Fail transfer telah dibatalkan</string>
-    <string name="file_transfer_preparing">Mempersiapkan transfer fail dengan %1$s. Harap tunggu&#8230;</string>
+    <string name="file_transfer_preparing">Mempersiapkan transfer fail dengan %1$s. Harap tunggu…</string>
     <string name="file_transfer_declined">Fail transfer telah ditampik</string>
     <string name="file_transfer_request_received">%1$s berbagi fail dengan Anda</string>
     <string name="file_transfer_send_error">Terjadi kesalahan saat mengirim fail ke %1$s</string>
@@ -345,7 +344,7 @@
     <string name="history_erase_all">Hapus semua riwayat obrolan kontak</string>
     <string name="history_purge_for_contact_warning">Anda yakin ingin menghapus semua pesan yang dipilih selama %1$s?</string>
     <string name="history_purge_all_warning">Anda yakin ingin menghapus semua pesan untuk semua entitas?</string>
-    <string name="history_purge_count">Jumlah catatan riwayat yang terpengaruh: %1$s</string>
+    <string name="history_purge_count">Jumlah catatan sejarah yang dihapus: %1$s</string>
     <string name="history_purge_error">Kesalahan menghapus pesan yang disimpan secara lokal untuk %1$s.</string>
     <string name="history_purge_media">Hapus media dari ponsel saya</string>
 
@@ -414,12 +413,12 @@
 
     <string name="address">Alamat</string>
     <string name="home">Beranda</string>
-        <string name="invalid_address">Alamat tidak valid: %1$s</string>
+    <string name="invalid_address">Alamat tidak valid: %1$s</string>
     <string name="join">Bergabunglah dengan</string>
 
     <string name="join_automatically">Gabung otomatis</string>
     <string name="lmc_not_supported">Penerima tidak mendukung koreksi pesan terakhir</string>
-    <string name="last_seen">Harini:%1$s</string>
+    <string name="last_seen">Harini: %1$s</string>
     <string name="leave_chat_room">Tinggalkan chatRoom</string>
     <string name="locally_on_hold">Lokal ditahan</string>
     <string name="login_credential">Login Kredensial Pengguna</string>
@@ -433,8 +432,7 @@
 
     <string name="message_delivery_error">Gagal mengirim pesan.</string>
     <string name="message_delivery_internal_error">Terjadi kesalahan internal. Ini kemungkinan besar bug. Silakan laporkan melalui log debug.</string>
-    <string name="message_delivery_not_supported">Protokol yang Anda gunakan tidak mendukung pesan offline.
-        Anda dapat mencoba menjangkau %1$s melalui protokol lain atau menunggu hingga dia online.</string>
+    <string name="message_delivery_not_supported">Protokol yang Anda gunakan tidak mendukung pesan offline. Anda dapat mencoba menjangkau %1$s melalui protokol lain atau menunggu hingga dia online.</string>
     <string name="message_delivery_unknown_error">Kesalahan tidak dikenal telah terjadi saat mengirim pesan Anda.</string>
     <string name="message_delivery_unsupported_operation">Operasi tidak didukung.</string>
     <string name="message_delivery_network_error">Terjadi masalah jaringan. Silakan periksa konfigurasi jaringan Anda dan coba lagi.</string>
@@ -448,7 +446,7 @@
     <string name="no">Tidak ada</string>
     <string name="not_authorized">Tidak diotorisasi</string>
     <string name="not_authorized_hint">Anda tidak berwenang mengakses server. Periksa pengaturan akun, kata sandi atau aktifkan Registrasi IB dan coba lagi:\n%1$s"</string>
-    <string name="offline">Luring</string>
+    <string name="offline">Offline</string>
     <string name="ok">OK</string>
     <string name="online">Online</string>
     <string name="open_file_vai_image">Klik untuk membuka file.</string>
@@ -470,7 +468,7 @@
     <string name="recent_messages">Percakapan terbaru</string>
     <string name="received_">%1$s diterima</string>
     <string name="referred">Disebutkan</string>
-    <string name="restoring_">Memulihkan&#8230;</string>
+    <string name="restoring_">Memulihkan…</string>
 
     <string name="decline">Tampik</string>
     <string name="remove">Hapus</string>
@@ -506,7 +504,7 @@
     <string name="send_message_failed">Gagal mengirim pesan: %1$s</string>
     <string name="send_message_not_supported">Badan yang Anda pilih tidak mendukung perpesanan obrolan instan: %1$s</string>
     <string name="server_chatroom">Ruang Obrolan Server</string>
-    <string name="shutting_down">mematikan&#8230;</string>
+    <string name="shutting_down">mematikan…</string>
     <string name="status">Status</string>
     <string name="type_your_request_reason">Ketikkan alasan permintaan Anda</string>
     <string name="unknown">Tidak diketahui</string>
@@ -629,7 +627,7 @@
         Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/>
         Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html></string>
     <string name="proceed">Lanjutkan</string>
-    <string name="cert_info_issued_to">&lt;b>Dikeluarkan ke&lt;/b></string>
+    <string name="cert_info_issued_to">&lt;b&gt;Dikeluarkan ke&lt;/b&gt;</string>
     <string name="cert_info_chain">Rantai Sertifikat:</string>
     <string name="cert_info_C">Nama Negara:</string>
     <string name="cert_info_CN">Nama Umum:</string>
@@ -637,16 +635,16 @@
     <string name="cert_info_O">Organisasi:</string>
     <string name="cert_info_OU">Unit Organisasi:</string>
     <string name="cert_info_ST">Nama Negara atau Provinsi:</string>
-    <string name="cert_info_issued_by">&lt;b>Dikeluarkan Oleh&lt;/b></string>
-    <string name="cert_info_validity">&lt;b>Validitas&lt;/b></string>
+    <string name="cert_info_issued_by">&lt;b&gt;Dikeluarkan Oleh&lt;/b&gt;</string>
+    <string name="cert_info_validity">&lt;b&gt;Validitas&lt;/b&gt;</string>
     <string name="cert_info_issued_on">Diterbitkan Pada:</string>
     <string name="cert_info_expires_on">Kedaluwarsa pada:</string>
-    <string name="cert_info_fingerprints">&lt;b>Sidik Jari&lt;/b></string>
-    <string name="cert_info_details">&lt;b>Info Sertifikat&lt;/b></string>
+    <string name="cert_info_fingerprints">&lt;b&gt;Sidik Jari&lt;/b&gt;</string>
+    <string name="cert_info_details">&lt;b&gt;Info Sertifikat&lt;/b&gt;</string>
     <string name="cert_info_SN">Nomor Seri:</string>
     <string name="cert_info_version">Versi:</string>
     <string name="cert_info_sign_algo">Algoritme Tanda Tangan:</string>
-    <string name="cert_info_pubkey_info">&lt;b>Info Tombol Publik&lt;/b></string>
+    <string name="cert_info_pubkey_info">&lt;b&gt;Info Tombol Publik&lt;/b&gt;</string>
     <string name="cert_info_algo">Algoritma:</string>
     <string name="cert_info_pubkey">Kunci Publik:</string>
     <string name="cert_info_key_bits">%1$s bit</string>
@@ -656,7 +654,7 @@
     <string name="certificate_show">Tampilkan Sertifikat</string>
     <string name="unsaved_changes">Anda memiliki perubahan yang belum disimpan. Simpan atau Batal dan keluar</string>
     <string name="unsaved_changes_title">Perubahan Tidak Tersimpan</string>
-    <string name="please_wait">Harap tunggu&#8230;</string>
+    <string name="please_wait">Harap tunggu…</string>
 
     <!-- Security info -->
     <string name="security_audio_not_secure">Audio tidak aman</string>
@@ -790,7 +788,7 @@
     <string name="media_security_warning_no_rs_match">&lt;html>Tidak ada rahasia bersama yang dipertahankan.&lt;br/>&lt;b>Verifikasi SAS direkomendasikan&lt;/b>&lt;/html></string>
     <string name="media_security_warning_no_expected_rs_match">&lt;html>Rahasia bersama retensi yang diharapkan tidak ada.&lt;br/>&lt;b>Verifikasi SAS diperlukan&lt;/b>&lt;br/>Jika kode SAS tidak cocok, maka hangup dan coba lagi&lt;/html></string>
     <string name="media_security_zrtp_generic_message">&lt;html>Masalah ZRTP parah terdeteksi.&lt;br/>&lt;b>Panggilan Anda tidak aman&lt;/b>&lt;br/>Kode kesalahan : %1$s&lt;/html></string>
-    <string name="media_security_zrtp_handshake_timeout">Panggilan tidak aman; Batas waktu jabat tangan RTP:%1$s</string>
+    <string name="media_security_zrtp_handshake_timeout">Panggilan tidak aman; Batas waktu jabat tangan RTP: %1$s</string>
 
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">Enkripsi panggilan telah berakhir: %1$s</string>

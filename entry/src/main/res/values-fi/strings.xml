@@ -48,7 +48,7 @@
     <string name="call_transfer">Siirto</string>
     <string name="call_transfer_failed">Puhelunsiirtoa ei voitu jatkaa: %1$s ⇢ %2$s\n%3$s</string>
     <string name="call_transfer_hint">Valitse siirrettävän yhteystiedon nimi ja paina \"Siirrä\".</string>
-    <string name="call_transfer_msg">%1$s puhelua siirretään kohteeseen %2$s</string>
+    <string name="call_transfer_msg">%1$s puhelua siirretään kohteeseen… %2$s</string>
 
     <string name="attach_picture">Kuva</string>
     <string name="attach_take_picture">Ota kuva</string>
@@ -224,7 +224,7 @@
     <string name="http_authorization_request">HTTP-valtuutuspyyntö</string>
     <string name="http_authorization_request_instruction">HTTP (%1$s) Valtuutus kohteelle %2$s\nVarmistuskoodi: %3$s\nHaluatko hyväksyä tämän pyynnön tilille:\n%4$s?\n\nTarkista että annettu ID vastaa sivustoa jos mahdollista</string>
     <string name="app_libraries">aTalk käyttää seuraavia kolmannen osapuolen kirjastoja: %1$s</string>
-    <string name="atalk_doap">aTalk toimii saumattomasti lähes kaikkien verkossa saatavilla olevien XMPP-palvelimien kanssa, rajoituksina vain tuetut palvelinominaisuudet. Katso tuettujen XEP-palvelimien ja XMPP-asiakasohjelmien standardien luettelo osoitteesta &lt;a href="https://xmpp.org/doap/atalk.doap">atalk.doap&lt;/a>.</string>
+    <string name="atalk_doap">aTalk toimii saumattomasti lähes kaikkien verkossa saatavilla olevien XMPP-palvelimien kanssa, rajoituksina vain tuetut palvelinominaisuudet. Katso tuettujen XEP-palvelimien ja XMPP-asiakasohjelmien standardien luettelo osoitteesta &lt;a href="https://xmpp.org/doap/atalk.doap"&gt;atalk.doap&lt;/a&gt;.</string>
     <string name="powered_by">Voimanlähteenä atalk.org</string>
 
     <!-- PTT Chat -->
@@ -320,7 +320,7 @@
     <string name="history_erase_all">Pyyhi keskusteluhistoria kaikille yhteystiedoille</string>
     <string name="history_purge_for_contact_warning">Oletko varma että haluat tyhjentää kaikki valitut viestit kohteelle %1$s?</string>
     <string name="history_purge_all_warning">Oletko varma että haluat tyhjentää kaikki viestit kaikille yksiköille?</string>
-    <string name="history_purge_count">Vaikuttavien historiatietojen määrä: %1$s</string>
+    <string name="history_purge_count">Poistettujen historiatietojen määrä: %1$s</string>
     <string name="history_purge_error">Virhe poistaessa paikallisesti talletettuja viestejä kohteelle %1$s.</string>
     <string name="history_purge_media">Poista kaikki media puhelimestani</string>
 
@@ -389,12 +389,12 @@
 
     <string name="address">Osoite</string>
     <string name="home">Koti</string>
-        <string name="invalid_address">Virheellinen osoite: %1$s</string>
+    <string name="invalid_address">Virheellinen osoite: %1$s</string>
     <string name="join">Liity</string>
 
     <string name="join_automatically">Liity automaattisesti</string>
     <string name="lmc_not_supported">Vastaanottaja ei tue viimeisen viestin korjausta</string>
-    <string name="last_seen">Tänään:%1$s</string>
+    <string name="last_seen">Tänään: %1$s</string>
     <string name="leave_chat_room">Lähde keskusteluhuoneesta</string>
     <string name="locally_on_hold">Paikallisesti pidossa</string>
     <string name="login_credential">Sisäänkirjautumisen Käyttäjätunnukset</string>
@@ -576,12 +576,12 @@
     <!-- Security certificates -->
     <string name="trust_always">Luota aina tähän varmenteeseen</string>
     <string name="cert_dialog_title">Varmenteen tarkistus</string>
-    <string name="cert_dialog_description"><html>%1$s ei voi tarkistaa palvelimen identiteettiä yhdistäessä kohteeseen <br /><b>%2$s</b><br /><br />Varmenne ei ole luotettava (itse allekirjoitettu varmenne), tarkoittaen että palvelimen identiteettiä ei voida automaattisesti varmistaa.<br /><br />Jatketaanko yhdistämistä vain tämän kerran?<br />Saadaksesi lisävaihtoehtoja ja tietoja, klikkaa Näytä Varmenne.</html></string>
-    <string name="cert_dialog_description_no_host"><html>%1$s ei voi varmistaa palvelimen varmenteen identiteettiä.<br /><br /> Varmenne ei ole luotettu (itse allekirjoitettu varmenne), tarkoittaen että palvelimen identiteettiä ei voida automaattisesti todentaa.<br /><br /> Jatketaanko yhdistämistä vain tämän kerran?<br /> Klikkaa Näytä Varmenne saadaksesi lisää vaihtoehtoja ja tietoa.</html></string>
-    <string name="cert_dialog_client_description"><html>%1$s ei voi varmistaa yhdistävän asiakasohjelman identiteettiä.<br /><br /> Varmenne ei ole luotettu (itse allekirjoitettu varmenne), tarkoittaen että asiakasohjelman identiteettiä ei voida automaattisesti varmistaa.<br /><br /> Jatketaanko yhdistämistä vain tämän kerran?<br /> Klikkaa Näytä Varmenne saadaksesi lisää vaihtoehtoja ja tietoa.</html></string>
-    <string name="cert_dialog_peer_description"><html>%1$s ei voi varmistaa vertaisen identiteettiä %2$s.<br /><br /> Varmenne ei ole luotettu (itse allekirjoitettu varmenne), tarkoittaen että vertaisen identiteettiä ei voida automaattisesti varmistaa.<br /><br /> Jatketaanko yhdistämistä vain tämän kerran?<br /> Klikkaa Näytä Varmenne saadaksesi lisää vaihtoehtoja ja tietoa.</html></string>
+    <string name="cert_dialog_description">&lt;html&gt;%1$s ei voi tarkistaa palvelimen identiteettiä yhdistäessä kohteeseen &lt;br/&gt;&lt;b&gt;%2$s&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Varmenne ei ole luotettava (itse allekirjoitettu varmenne), tarkoittaen että palvelimen identiteettiä ei voida automaattisesti varmistaa.&lt;br/&gt;&lt;br/&gt;Jatketaanko yhdistämistä vain tämän kerran?&lt;br/&gt;Saadaksesi lisävaihtoehtoja ja tietoja, klikkaa Näytä Varmenne.&lt;/html&gt;</string>
+    <string name="cert_dialog_description_no_host">&lt;html&gt;%1$s ei voi varmistaa palvelimen varmenteen identiteettiä.&lt;br/&gt;&lt;br/&gt; Varmenne ei ole luotettu (itse allekirjoitettu varmenne), tarkoittaen että palvelimen identiteettiä ei voida automaattisesti todentaa.&lt;br/&gt;&lt;br/&gt; Jatketaanko yhdistämistä vain tämän kerran?&lt;br/&gt; Klikkaa Näytä Varmenne saadaksesi lisää vaihtoehtoja ja tietoa.&lt;/html&gt;</string>
+    <string name="cert_dialog_client_description">&lt;html&gt;%1$s ei voi varmistaa yhdistävän asiakasohjelman identiteettiä.&lt;br/&gt;&lt;br/&gt; Varmenne ei ole luotettu (itse allekirjoitettu varmenne), tarkoittaen että asiakasohjelman identiteettiä ei voida automaattisesti varmistaa.&lt;br/&gt;&lt;br/&gt; Jatketaanko yhdistämistä vain tämän kerran?&lt;br/&gt; Klikkaa Näytä Varmenne saadaksesi lisää vaihtoehtoja ja tietoa.&lt;/html&gt;</string>
+    <string name="cert_dialog_peer_description">&lt;html&gt;%1$s ei voi varmistaa vertaisen identiteettiä %2$s.&lt;br/&gt;&lt;br/&gt; Varmenne ei ole luotettu (itse allekirjoitettu varmenne), tarkoittaen että vertaisen identiteettiä ei voida automaattisesti varmistaa.&lt;br/&gt;&lt;br/&gt; Jatketaanko yhdistämistä vain tämän kerran?&lt;br/&gt; Klikkaa Näytä Varmenne saadaksesi lisää vaihtoehtoja ja tietoa.&lt;/html&gt;</string>
     <string name="proceed">Jatka</string>
-    <string name="cert_info_issued_to"><b>Myönnetty kohteelle</b></string>
+    <string name="cert_info_issued_to">&lt;b&gt;Myönnetty kohteelle&lt;/b&gt;</string>
     <string name="cert_info_chain">Varmenneketju:</string>
     <string name="cert_info_C">Maan nimi:</string>
     <string name="cert_info_CN">Yleinen nimi:</string>
@@ -589,16 +589,16 @@
     <string name="cert_info_O">Organisaatio:</string>
     <string name="cert_info_OU">Organisaatioyksikkö:</string>
     <string name="cert_info_ST">Osavaltion tai maakunnan nimi:</string>
-    <string name="cert_info_issued_by"><b>Myöntäjä:</b></string>
-    <string name="cert_info_validity"><b>Voimassaolo</b></string>
+    <string name="cert_info_issued_by">&lt;b&gt;Myöntäjä:&lt;/b&gt;</string>
+    <string name="cert_info_validity">&lt;b&gt;Voimassaolo&lt;/b&gt;</string>
     <string name="cert_info_issued_on">Myöntämisen ajankohta:</string>
     <string name="cert_info_expires_on">Vanhenee:</string>
-    <string name="cert_info_fingerprints"><b>Sormenjäljet</b></string>
-    <string name="cert_info_details"><b>Varmenteen tiedot</b></string>
+    <string name="cert_info_fingerprints">&lt;b&gt;Sormenjäljet&lt;/b&gt;</string>
+    <string name="cert_info_details">&lt;b&gt;Varmenteen tiedot&lt;/b&gt;</string>
     <string name="cert_info_SN">Sarjanumero:</string>
     <string name="cert_info_version">Versio:</string>
     <string name="cert_info_sign_algo">Allekirjoitusalgoritmi:</string>
-    <string name="cert_info_pubkey_info"><b>Julkisen avaimen tiedot</b></string>
+    <string name="cert_info_pubkey_info">&lt;b&gt;Julkisen avaimen tiedot&lt;/b&gt;</string>
     <string name="cert_info_algo">Algoritmi:</string>
     <string name="cert_info_pubkey">Julkinen avain:</string>
     <string name="cert_info_key_bits">%1$s bittiä</string>
@@ -642,7 +642,7 @@
     <string name="update_up_to_date">Nykyinen asennettu versiosi: (%1$s-%2$s) on ajan tasalla. Verkossa saatavilla oleva versio: (%3$s-%4$s).</string>
     <string name="update_new_version_none">Ei uutta versiota</string>
     <string name="update_install_update">Asenna päivitykset</string>
-    <string name="update_download_failed">Uuden päivityksen lataaminen epäonnistui (%s)!</string>
+    <string name="update_download_failed">Uuden päivityksen lataaminen epäonnistui (%1$s)!</string>
     <string name="update_version_invalid">Ladattu apk ei täsmää; todellinen: %1$s (%2$s)</string>
     <string name="update_new_version_available">Uusi ohjelmistoversio (%1$s) on saatavilla.</string>
 
@@ -735,15 +735,14 @@
     <string name="media_configform_audio_device_config_changed">Äänilaitteiden määrittelyt muutettu</string>
     <string name="media_configform_audio_device_config_management_click">Klikkaa tästä päästäksesi laitehallintaan</string>
     <string name="media_configform_preview">Esikatselu</string>
-    <string name="media_security_checksum_mismatch"><html>Sisäisen ZRTP-paketin tarkistussumma ei täsmää.<br />Jos näet tämän viestin usein, se voi tarkoittaa palvelunestohyökkäystä!</html></string>
-    <string name="media_security_data_send_failed"><html> Salaustietojen lähettäminen epäonnistui. Internet-datayhteys tai vertainen on alhaalla. <br /><b>Puhelusi ei ole turvallinen</b><br />Virhekoodi: %1$s</html></string>
-    <string name="imedia_security_retry_rate_exceeded"><html>Liian monta uudelleenyritystä turvallisuuskättelyn aikana. Tämä voi tarkoittaa, että vastapuolella on internetyhteysongelmia. <br /><b>Puhelusi ei ole turvallinen</b><br />Virhekoodi: %1$s</html></string>
-    <string name="media_security_internal_protocol_error"><html>Tapahtui sisäinen protokollavirhe.<br /><b>Puheluasi ei ole suojattu</b><br />Virhekoodi: %1$s</html></string>
-    <string name="media_security_warning_no_rs_match"><html>Säilytettyä jaettua salaisuutta ei ole saatavilla.<br /><b> SAS-vahvistusta suositellaan</b></html></string>
-    <string name="media_security_warning_no_expected_rs_match"><html>Odotettu säilytetty jaettu salaisuus puuttuu.<br /><b>SAS-vahvistus vaaditaan</b><br />Jos SAS-koodit eivät täsmää, katkaise puhelu ja yritä uudelleen</html></string>
-    <string name="media_security_zrtp_generic_message"><html>Vakava ZRTP-ongelma havaittiin.<br /><b>Puheluasi ei ole suojattu</b><br />Virhekoodi: %1$s</html></string>
-    <string name="media_security_zrtp_handshake_timeout">Puhelu ei ole suojattu; RTP-kättelyn aikakatkaisu:%1$s</string>
-
+    <string name="media_security_checksum_mismatch">&lt;html&gt;Sisäisen ZRTP-paketin tarkistussumma ei täsmää.&lt;br/&gt;Jos näet tämän viestin usein, se voi tarkoittaa palvelunestohyökkäystä!&lt;/html&gt;</string>
+    <string name="media_security_data_send_failed">&lt;html&gt; Salaustietojen lähettäminen epäonnistui. Internet-datayhteys tai vertainen on alhaalla. &lt;br/&gt;&lt;b&gt;Puhelusi ei ole turvallinen&lt;/b&gt;&lt;br/&gt;Virhekoodi: %1$s&lt;/html&gt;</string>
+    <string name="imedia_security_retry_rate_exceeded">&lt;html&gt;Liian monta uudelleenyritystä turvallisuuskättelyn aikana. Tämä voi tarkoittaa, että vastapuolella on internetyhteysongelmia. &lt;br/&gt;&lt;b&gt;Puhelusi ei ole turvallinen&lt;/b&gt;&lt;br/&gt;Virhekoodi: %1$s&lt;/html&gt;</string>
+    <string name="media_security_internal_protocol_error">&lt;html&gt;Tapahtui sisäinen protokollavirhe.&lt;br/&gt;&lt;b&gt;Puheluasi ei ole suojattu&lt;/b&gt;&lt;br/&gt;Virhekoodi: %1$s&lt;/html&gt;</string>
+    <string name="media_security_warning_no_rs_match">&lt;html&gt;Säilytettyä jaettua salaisuutta ei ole saatavilla.&lt;br/&gt;&lt;b&gt; SAS-vahvistusta suositellaan&lt;/b&gt;&lt;/html&gt;</string>
+    <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Odotettu säilytetty jaettu salaisuus puuttuu.&lt;br/&gt;&lt;b&gt;SAS-vahvistus vaaditaan&lt;/b&gt;&lt;br/&gt;Jos SAS-koodit eivät täsmää, katkaise puhelu ja yritä uudelleen&lt;/html&gt;</string>
+    <string name="media_security_zrtp_generic_message">&lt;html&gt;Vakava ZRTP-ongelma havaittiin.&lt;br/&gt;&lt;b&gt;Puheluasi ei ole suojattu&lt;/b&gt;&lt;br/&gt;Virhekoodi: %1$s&lt;/html&gt;</string>
+    <string name="media_security_zrtp_handshake_timeout">Puhelu ei ole suojattu; RTP-kättelyn aikakatkaisu: %s</string>
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">Puhelun salaus on päättynyt: %1$s</string>
 
@@ -1204,7 +1203,7 @@
     <string name="camera_permission_denied_feedback">Kaikki kameraan liittyvät toiminnot eivät ole käytettävissä ennen kuin hyväksyt lupapyynnön</string>
 
     <string name="contacts_permission_denied_dialog_title">Lupapyyntö yhteystietoihin</string>
-    <string name="contacts_permission_denied_feedback">Yhteystietojen käyttöoikeutta tarvitaan puhelinnumeroiden käyttämiseen VoIP-PBX-puhelinjärjestelmän määrityksissä.</string>
+    <string name="contacts_permission_denied_feedback">Lupa yhteystietoihin vaaditaan puhelimen tilan hallintaan ja puheluiden määrittämiseen</string>
 
     <string name="music_permission_denied_dialog_title">Musiikin ja äänen käytön lupapyyntö</string>
     <string name="music_permission_denied_feedback">Mediaäänitiedostot eivät ole käytettävissä, ennen kuin hyväksyt lupapyynnön</string>

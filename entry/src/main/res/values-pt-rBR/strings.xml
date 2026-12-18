@@ -73,7 +73,7 @@
     <string name="call_transfer">Transferência</string>
     <string name="call_transfer_failed">Falha ao prosseguir com a transferência de chamada: %1$s ⇢ %2$s\n%3$s</string>
     <string name="call_transfer_hint">Selecione o nome do contato que você deseja transferir e depois clique em Transferir.</string>
-    <string name="call_transfer_msg">%1$s transferência de chamada para %2$s</string>
+    <string name="call_transfer_msg">%1$s transferência de chamada para… %2$s</string>
 
     <string name="attach_picture">Fotos</string>
     <string name="attach_take_picture">Fazer uma foto</string>
@@ -214,8 +214,7 @@
     <string name="connected">Conectado</string>
     <string name="connecting_">Conectando %1$s</string>
     <string name="connecting_status">Conectando…</string>
-    <string name="connection_failed_message">Falha ao fazer login na conta: Nome de usuário: %1$s\n
-        Nome do servidor: %2$s\nPor favor, verifique a sua conexão de internet OU contacte administrador da sua rede para mais informações.</string>
+    <string name="connection_failed_message">Falha ao fazer login na conta: Nome de usuário: %1$s\n Nome do servidor: %2$s\nPor favor, verifique a sua conexão de internet OU contacte administrador da sua rede para mais informações.</string>
     <string name="connecting">Conectando</string>
     <string name="contact_active">** %1$s está activo na sessão de conversa</string>
     <string name="contact_composing">** %1$s está digitando uma mensagem</string>
@@ -278,7 +277,7 @@
     <string name="permission_location_required">É necessária permissão de localização para esta demonstração.</string>
 
     <!-- Persistent Store -->
-    <string name="export_sql_db">Exportar base de dados SQL do aTalk </string>
+    <string name="export_sql_db">Exportar base de dados SQL do aTalk</string>
     <string name="purge_debug_log">Remover o arquivo de registro do aTalk</string>
     <string name="purge_sql_db">Aviso! Remover a base de dados SQL do aTalk</string>
     <string name="refresh_apply">Aplicar</string>
@@ -344,7 +343,7 @@
     <string name="history_erase_all">Excluir histórico de conversa para todos os contatos</string>
     <string name="history_purge_for_contact_warning">Tem certeza de que deseja limpar todas as mensagens selecionadas para %1$s?</string>
     <string name="history_purge_all_warning">Tem certeza de que quer excluir todas as mensagens de todos?</string>
-    <string name="history_purge_count">Número de registros históricos afetados: %1$s</string>
+    <string name="history_purge_count">Número de registros do histórico excluídos: %1$s</string>
     <string name="history_purge_error">Falha ao excluir mensagens armazenadas localmente para %1$s.</string>
     <string name="history_purge_media">Excluir mídia do meu aparelho</string>
 
@@ -413,12 +412,12 @@
 
     <string name="address">Endereço</string>
     <string name="home">Início</string>
-        <string name="invalid_address">Endereço inválido: %1$s</string>
+    <string name="invalid_address">Endereço inválido: %1$s</string>
     <string name="join">Participar</string>
 
     <string name="join_automatically">Participar automaticamente</string>
     <string name="lmc_not_supported">O destinatário não suporta a correção da última mensagem.</string>
-    <string name="last_seen">Hoje:%1$s</string>
+    <string name="last_seen">Hoje: %1$s</string>
     <string name="leave_chat_room">Sair da sala</string>
     <string name="locally_on_hold">Em espera</string>
     <string name="login_credential">Credenciais de login do usuário</string>
@@ -684,7 +683,7 @@
     <string name="update_up_to_date">Sua versão instalada atual: (%1$s-%2$s) está atualizada. Versão disponível online: (%3$s-%4$s).</string>
     <string name="update_new_version_none">Não há atualizações</string>
     <string name="update_install_update">Instalar atualização</string>
-    <string name="update_download_failed">Falha ao baixar a nova atualização (%s)!</string>
+    <string name="update_download_failed">Falha ao baixar a nova atualização (%1$s)!</string>
     <string name="update_version_invalid">O apk baixado não corresponde; atual: %1$s (%2$s)</string>
     <string name="update_new_version_available">Uma nova versão (%1$s) de software está disponível.</string>
 
@@ -784,7 +783,7 @@
     <string name="media_security_warning_no_rs_match">&lt;html&gt;Nenhum segredo compartilhado preservado disponível.&lt;br/&gt;&lt;b&gt;Recomenda-se a verificação SAS&lt;/b&gt;&lt;/html&gt;</string>
     <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Falta um segredo compartilhado retido previsto.&lt;br/&gt;&lt;b&gt;Requerida verificação SAS&lt;/b&gt;&lt;br/&gt;Se os códigos SAS não corresponderem, desligue e tente novamente&lt;/html&gt;</string>
     <string name="media_security_zrtp_generic_message">&lt;html&gt;Foi detectado um grave problema com o ZRTP.&lt;br/&gt;&lt;b&gt;Sua ligação não está segura&lt;/b&gt;&lt;br/&gt;Código de erro: %1$s&lt;/html&gt;</string>
-    <string name="media_security_zrtp_handshake_timeout">A chamada não é segura; Tempo limite de handshake RTP:%1$s</string>
+    <string name="media_security_zrtp_handshake_timeout">A chamada não é segura; Tempo limite de handshake RTP: %1$s</string>
 
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">A ligação cryptografada terminou: %1$s</string>
@@ -852,7 +851,7 @@
 
     <!-- Settings -->
     <string name="commit_progress_message">Salvando alterações da conta, por favor aguarde…</string>
-    <string name="commit_progress_title">"Alocando…"</string>
+    <string name="commit_progress_title">Alocando…</string>
     <string name="settings_not_set">(Não definido)</string>
 
     <!-- Encoding settings -->
@@ -1248,7 +1247,7 @@
     <string name="camera_permission_denied_feedback">Todas as atividades associadas à câmera não serão disponíveis até que você conceda a permissão necessária</string>
 
     <string name="contacts_permission_denied_dialog_title">Pedido de permissão de contatos</string>
-    <string name="contacts_permission_denied_feedback">A permissão de acesso aos contactos é necessária para aceder aos números de telefone na configuração de telefonia VoIP-PBX.</string>
+    <string name="contacts_permission_denied_feedback">É necessária permissão de contatos para acesso ao estado de telefone e configuração de ligações</string>
 
     <string name="music_permission_denied_dialog_title">Pedido de permissão de música e áudio</string>
     <string name="music_permission_denied_feedback">O arquivo de áudio de mídia não estará acessível até que você conceda a solicitação de permissão</string>
