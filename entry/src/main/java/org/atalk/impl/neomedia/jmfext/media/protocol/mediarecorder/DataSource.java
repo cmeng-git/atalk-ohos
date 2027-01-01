@@ -53,10 +53,10 @@ import javax.media.format.VideoFormat;
 import javax.media.protocol.BufferTransferHandler;
 import javax.media.protocol.PushBufferStream;
 
-import org.atalk.ohos.R;
 import org.atalk.ohos.aTalkApp;
 import org.atalk.ohos.gui.call.VideoCallActivity;
 import org.atalk.ohos.gui.call.VideoHandlerFragment;
+import org.atalk.ohos.R;
 import org.atalk.impl.neomedia.codec.FFmpeg;
 import org.atalk.impl.neomedia.codec.video.h264.H264;
 import org.atalk.impl.neomedia.device.util.AndroidCamera;
@@ -463,7 +463,7 @@ public class DataSource extends AbstractPushBufferCaptureDevice {
     /**
      * Must use H264/RTP for video encoder
      * After API 23, android doesn't allow non seekable file descriptors i.e. mOutputFile = null
-     * org.atalk.ohos E/(DataSource.java:294)#startVideoRecording: IllegalStateException (media recorder) in configuring data source: : null
+     * org.atalk.android E/(DataSource.java:294)#startVideoRecording: IllegalStateException (media recorder) in configuring data source: : null
      * java.lang.IllegalStateException
      * at android.media.MediaRecorder._start(Native Method)
      * at android.media.MediaRecorder.start(MediaRecorder.java:1340)
@@ -1606,11 +1606,15 @@ public class DataSource extends AbstractPushBufferCaptureDevice {
 
     private void stopBackgroundThread() {
         if (backgroundThread != null) {
+            if (mBackgroundHandler != null) {
+                // This ensures no further messages can be enqueued to a dead handler thread.
+                mBackgroundHandler.removeCallbacksAndMessages(null);
+                mBackgroundHandler = null;
+            }
             backgroundThread.quitSafely();
             try {
                 backgroundThread.join();
                 backgroundThread = null;
-                mBackgroundHandler = null;
             }
             catch (InterruptedException e) {
                 Timber.e("Stop background thread exception: %s", e.getMessage());

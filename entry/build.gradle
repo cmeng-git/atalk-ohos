@@ -58,8 +58,8 @@ android {
         namespace = 'org.atalk.ohos'
         applicationId = 'org.atalk.ohos'
 
-        versionCode 102100
-        versionName "01.02.100"
+        versionCode 102200
+        versionName "01.02.200"
 
         minSdkVersion rootProject.minSdk
         targetSdkVersion rootProject.compileSdk
@@ -147,7 +147,9 @@ android {
                 }
             }
         }
-        buildTypes.release.signingConfig = signingConfigs.release
+        // buildTypes.release.signingConfig = signingConfigs.release
+        // Allow release apk with obfuscation to be installed over debug apk for testing.
+        buildTypes.release.signingConfig = signingConfigs.getByName("debug")
     }
 
     sourceSets {
@@ -204,7 +206,7 @@ dependencies {
     // v1.19.0 required API-37; The upgrade will need AGP 9.x.x, dropping support for case R.id.xxx.
     implementation 'androidx.core:core-ktx:1.20.0'
 
-    implementation 'androidx.activity:activity-ktx:1.13.0'
+    implementation 'androidx.activity:activity-ktx:1.13.1'
     implementation 'androidx.appcompat:appcompat:1.8.0'
     implementation 'androidx.constraintlayout:constraintlayout:2.2.2'
     implementation 'androidx.fragment:fragment-ktx:1.9.2'
@@ -212,8 +214,8 @@ dependencies {
     implementation 'androidx.legacy:legacy-support-v13:1.0.0'
     implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'
     implementation 'androidx.preference:preference-ktx:1.2.1'
-    implementation 'androidx.media3:media3-exoplayer:1.11.1'
-    implementation 'androidx.media3:media3-ui:1.11.1'
+    implementation 'androidx.media3:media3-exoplayer:1.11.2'
+    implementation 'androidx.media3:media3-ui:1.11.2'
     // implementation "androidx.webkit:webkit:1.14.0"
 
     implementation('com.jakewharton.timber:timber:5.0.1') {
@@ -308,6 +310,7 @@ dependencies {
     implementation 'org.whispersystems:signal-protocol-java:2.8.1'
 
     implementation 'com.google.code.gson:gson:2.15.0'
+    // Do not change, else cannot compile Translator class.
     compileOnly 'org.projectlombok:lombok:1.18.48'
     // implementation 'net.clojars.dulouser:libretranslate-java:1.0.7'
     // implementation "space.dynomake:libretranslate-java:1.0.9" // inaccessible

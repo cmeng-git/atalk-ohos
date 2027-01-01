@@ -1201,7 +1201,9 @@
     <string name="opus_sampling_rate">Taxa de amostragem</string>
     <string name="opus_bitrate">Taxa média de bits do codificador (kbps)</string>
     <string name="opus_complexity">Complexidade do codificador</string>
-    <string name="opus_min_expected_packet_loss">Perda mínima esperada de pacotes(%)</string>
+    <string name="opus_min_expected_packet_loss">Perda mínima esperada de pacotes (%)</string>
+    <string name="opus_dtx_enable">Recomenda-se a ativação da Transmissão Descontínua (DTX) do Opus para pausas naturais na conversação durante chamadas de voz.</string>
+    <string name="opus_fec_enable">Ative o FEC *in-band* do Opus para voz interativa e chamadas em tempo real através de redes com perdas ou elevada latência.</string>
     <string name="opus_encoder_settings">Definir as configurações do codificador Opus</string>
     <string name="opus_use_dtx">Usar DTX</string>
     <string name="opus_use_fec">Usar inband FEC</string>

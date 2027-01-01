@@ -421,20 +421,19 @@
     <string name="network_assert_error">يجب تسجيل الدخول إلى مزود Jabber قبل أن تتمكن من التواصل.</string>
     <string name="no">لا</string>
     <string name="not_authorized">غير مخول</string>
-    <string name="not_authorized_hint">ليس لديك إذن للوصول إلى الخادم. تحقق من إعدادات الحساب، كلمة المرور، أو قم بتمكين تسجيل IB وحاول مرة أخرى:\n %s</string>
+    <string name="not_authorized_hint">ليس لديك إذن للوصول إلى الخادم. تحقق من إعدادات الحساب، كلمة المرور، أو قم بتمكين تسجيل IB وحاول مرة أخرى:\n %1$s</string>
     <string name="offline">غير متصل</string>
     <string name="ok">موافق</string>
     <string name="online">متصل</string>
     <string name="open_file_vai_image">انقر لفتح الملف.</string>
     <string name="play">تشغيل</string>
     <string name="rename">إعادة تسمية</string>
-    <string name="registration_required">خطأ في تسجيل الحساب على الخادم\n: %s</string>
+    <string name="registration_required">خطأ في تسجيل الحساب على الخادم\n:%1$s</string>
     <string name="save">حفظ</string>
     <string name="submit">إرسال</string>
     <string name="user_login">يرجى تسجيل الدخول</string>
     <string name="work">العمل</string>
-    <string name="xmpp_connection_error">حدثت مشكلة أثناء الاتصال بـ XMPP:\n %s</string>
-
+    <string name="xmpp_connection_error">حدثت مشكلة أثناء الاتصال بـ XMPP:\n %1$s</string>
     <!-- Call -->
     <string name="btn_video_tooltip">تبديل الفيديو</string>
     <string name="mic_control_title">مستوى كسب الميكروفون</string>
@@ -1159,6 +1158,8 @@
     <string name="opus_bitrate">متوسط معدل بت المشفر (كيلوبت/ثانية)</string>
     <string name="opus_complexity">تعقيد المشفر</string>
     <string name="opus_min_expected_packet_loss">الحد الأدنى لفقدان الحزم المتوقع (%)</string>
+    <string name="opus_dtx_enable">يُنصح بتفعيل ميزة الإرسال المتقطع (DTX) في ترميز Opus، وذلك لمراعاة فترات التوقف الطبيعية أثناء المحادثات في المكالمات الصوتية.</string>
+    <string name="opus_fec_enable">فعِّل ميزة تصحيح الأخطاء الأمامي (FEC) المدمجة في بروتوكول Opus لدعم الاتصالات الصوتية التفاعلية والمكالمات الفورية عبر الشبكات التي تعاني من فقدان البيانات أو زمن الوصول المرتفع.</string>
     <string name="opus_encoder_settings">تكوين إعدادات مشفر Opus</string>
     <string name="opus_use_dtx">استخدام DTX</string>
     <string name="opus_use_fec">استخدام FEC داخلي</string>

@@ -773,7 +773,7 @@
     <string name="media_security_warning_no_rs_match">&lt;html&gt;Недоступен сохранённый общий секрет. &lt;br/&gt;&lt;b&gt;Рекомендуется проверка SAS &lt;/b&gt;&lt;/html&gt;</string>
     <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Отсутствует ожидаемый сохранённый общий секрет. &lt;br/&gt;&lt;b&gt;Требуется проверка SAS &lt;/b&gt;&lt;br/&gt;Если коды SAS не совпадают, то зависание и повторите попытку &lt;/html&gt;</string>
     <string name="media_security_zrtp_generic_message">&lt;html&gt;Была обнаружена серьёзная проблема ZRTP. &lt;br/&gt;&lt;b&gt;Ваш вызов не является безопасным &lt;/b&gt;&lt;br/&gt;Код ошибки : %1$s &lt;/html&gt;</string>
-    <string name="media_security_zrtp_handshake_timeout">Вызов не безопасен; Время ожидания рукопожатия RTP: %1$s</string>
+    <string name="media_security_zrtp_handshake_timeout">Вызов не безопасен; Истекло время ожидания согласования RTP: %1$s</string>
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">Шифрование звонка закончилось: %1$s</string>
 
@@ -929,7 +929,7 @@
     <string name="jbr_telephony_domain">Домен телефонии</string>
     <string name="jbr_telephony_voip_pbx">Телефония VoIP-PBX</string>
     <string name="jbr_telephony_summary">Настроить параметры телефонии…</string>
-    <string name="jbr_use_default_stun">Использовать сервер Jitsi STUN (резервный)</string>
+    <string name="jbr_use_default_stun">Использовать сервер STUN (резервный)</string>
     <string name="jbr_use_ice">Использовать ICE</string>
     <string name="jbr_use_upnp">Использовать UPnP</string>
     <string name="jbr_user_id">ИД пользователя</string>
@@ -1190,6 +1190,8 @@
     <string name="opus_bitrate">Средний битрейт кодировщика (kbps)</string>
     <string name="opus_complexity">сложность кодирования</string>
     <string name="opus_min_expected_packet_loss">Минимальная ожидаемая потеря пакетов (%)</string>
+    <string name="opus_dtx_enable">Рекомендуется включить функцию прерывистой передачи (DTX) для кодека Opus, чтобы обеспечить естественные паузы в ходе голосового общения.</string>
+    <string name="opus_fec_enable">Включите внутрипотоковое FEC (прямое исправление ошибок) для кодека Opus при использовании интерактивной голосовой связи и звонков в режиме реального времени в сетях с потерей пакетов или высокой задержкой.</string>
     <string name="opus_encoder_settings">Настроить настройки кодировщика Opus</string>
     <string name="opus_use_dtx">Использовать DTX</string>
     <string name="opus_use_fec">Использовать inband FEC</string>

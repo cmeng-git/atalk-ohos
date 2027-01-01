@@ -742,7 +742,7 @@
     <string name="media_security_warning_no_rs_match">&lt;html&gt;Säilytettyä jaettua salaisuutta ei ole saatavilla.&lt;br/&gt;&lt;b&gt; SAS-vahvistusta suositellaan&lt;/b&gt;&lt;/html&gt;</string>
     <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Odotettu säilytetty jaettu salaisuus puuttuu.&lt;br/&gt;&lt;b&gt;SAS-vahvistus vaaditaan&lt;/b&gt;&lt;br/&gt;Jos SAS-koodit eivät täsmää, katkaise puhelu ja yritä uudelleen&lt;/html&gt;</string>
     <string name="media_security_zrtp_generic_message">&lt;html&gt;Vakava ZRTP-ongelma havaittiin.&lt;br/&gt;&lt;b&gt;Puheluasi ei ole suojattu&lt;/b&gt;&lt;br/&gt;Virhekoodi: %1$s&lt;/html&gt;</string>
-    <string name="media_security_zrtp_handshake_timeout">Puhelu ei ole suojattu; RTP-kättelyn aikakatkaisu: %s</string>
+    <string name="media_security_zrtp_handshake_timeout">Puhelu ei ole suojattu; RTP-kättelyn aikakatkaisu: %1$s</string>
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">Puhelun salaus on päättynyt: %1$s</string>
 
@@ -1157,7 +1157,9 @@
     <string name="opus_sampling_rate">Näytteenottotaajuus</string>
     <string name="opus_bitrate">Koodaajan keskimääräinen bittinopeus (kbps)</string>
     <string name="opus_complexity">Koodaajan kompleksisuus</string>
-    <string name="opus_min_expected_packet_loss">Pienin odotettu pakettihäviö(%)</string>
+    <string name="opus_min_expected_packet_loss">Pienin odotettu pakettihäviö (%)</string>
+    <string name="opus_dtx_enable">Opus Discontinuous Transmission (DTX) -toiminnon käyttöönottoa suositellaan puheluiden luonnollisia keskustelutaukoja varten.</string>
+    <string name="opus_fec_enable">Ota käyttöön Opus-koodekin sisäinen FEC (virheenkorjaus) interaktiivista puhetta ja reaaliaikaisia puheluita varten verkoissa, joissa esiintyy pakettihävikkiä tai suurta viivettä.</string>
     <string name="opus_encoder_settings">Määritä Opus-koodaajan asetukset</string>
     <string name="opus_use_dtx">Käytä DTX:ää</string>
     <string name="opus_use_fec">Käytä kaistan sisäistä FEC:tä</string>

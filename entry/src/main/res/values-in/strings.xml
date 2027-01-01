@@ -374,7 +374,7 @@
     <string name="chatroom_info_language">Bahasa</string>
     <string name="chatroom_info_ldap_group">Grup LDAP</string>
 
-    <string name="chatroom_create_error">Gagal membuat ruang obrolan:\n%1$s.</string>
+    <string name="chatroom_create_error">Gagal membuat ruang obrolan:\n%1$s</string>
     <string name="chatroom_create_join">Buah / Bergabung ruang obrolan</string>
 
     <string name="chatroom_destroy">Hancurkan chatRoom ini</string>
@@ -603,29 +603,29 @@
     <!-- Security certificates -->
     <string name="trust_always">Selalu percaya sertifikat ini</string>
     <string name="cert_dialog_title">Verifikasi Sertifikat</string>
-    <string name="cert_dialog_description">&lt;html>%1$s tidak dapat memverifikasi identitas server saat terhubung ke&lt;br/>&lt;b>%2$s&lt;/b>&lt;br/>&lt;br/>
+    <string name="cert_dialog_description">&lt;html&gt;%1$s tidak dapat memverifikasi identitas server saat terhubung ke&lt;br/&gt;&lt;b&gt;%2$s&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;
         Sertifikat tidak dipercaya (sertifikat yang ditandatangani sendiri), yang berarti bahwa server\'s
-        identitas tidak dapat diverifikasi secara otomatis.&lt;br/>&lt;br/>
-        Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/>
-        Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html></string>
-    <string name="cert_dialog_description_no_host">&lt;html>%1$s tidak dapat memverifikasi
-        identitas sertifikat server\'\.&lt;br/>&lt;br/>
+        identitas tidak dapat diverifikasi secara otomatis.&lt;br/&gt;&lt;br/&gt;
+        Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/&gt;
+        Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html&gt;</string>
+    <string name="cert_dialog_description_no_host">&lt;html&gt;%1$s tidak dapat memverifikasi
+        identitas sertifikat server\'\.&lt;br/&gt;&lt;br/&gt;
         Sertifikat tidak dipercaya (sertifikat yang ditandatangani sendiri), yang berarti bahwa server\'s
-        identitas tidak dapat diverifikasi secara otomatis.&lt;br/>&lt;br/>
-        Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/>
-        Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html></string>
-    <string name="cert_dialog_client_description">&lt;html>%1$s tidak dapat memverifikasi
-        identitas klien yang terhubung.&lt;br/>&lt;br/>
+        identitas tidak dapat diverifikasi secara otomatis.&lt;br/&gt;&lt;br/&gt;
+        Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/&gt;
+        Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html&gt;</string>
+    <string name="cert_dialog_client_description">&lt;html&gt;%1$s tidak dapat memverifikasi
+        identitas klien yang terhubung.&lt;br/&gt;&lt;br/&gt;
         Sertifikat tidak dipercaya (sertifikat yang ditandatangani sendiri), yang berarti bahwa klien\'s
-        identitas tidak dapat diverifikasi secara otomatis.&lt;br/>&lt;br/>
-        Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/>
-        Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html></string>
-    <string name="cert_dialog_peer_description">&lt;html>%1$s tidak dapat memverifikasi
-        identitas rekan %2$s.&lt;br/>&lt;br/>
+        identitas tidak dapat diverifikasi secara otomatis.&lt;br/&gt;&lt;br/&gt;
+        Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/&gt;
+        Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html&gt;</string>
+    <string name="cert_dialog_peer_description">&lt;html&gt;%1$s tidak dapat memverifikasi
+        identitas rekan %2$s.&lt;br/&gt;&lt;br/&gt;
         Sertifikat tidak dipercaya (sertifikat yang ditandatangani sendiri), yang berarti bahwa rekan\'s
-        identitas tidak dapat diverifikasi secara otomatis.&lt;br/>&lt;br/>
-        Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/>
-        Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html></string>
+        identitas tidak dapat diverifikasi secara otomatis.&lt;br/&gt;&lt;br/&gt;
+        Lanjutkan dengan koneksi hanya untuk contoh ini?&lt;br/&gt;
+        Untuk opsi dan info lebih lanjut, klik "Tampilkan Sertifikat".&lt;/html&gt;</string>
     <string name="proceed">Lanjutkan</string>
     <string name="cert_info_issued_to">&lt;b&gt;Dikeluarkan ke&lt;/b&gt;</string>
     <string name="cert_info_chain">Rantai Sertifikat:</string>
@@ -652,7 +652,7 @@
     <string name="cert_info_key_size">Ukuran Kunci:</string>
     <string name="cert_info_signature">Tanda Tangan:</string>
     <string name="certificate_show">Tampilkan Sertifikat</string>
-    <string name="unsaved_changes">Anda memiliki perubahan yang belum disimpan. Simpan atau Batal dan keluar</string>
+    <string name="unsaved_changes">Anda memiliki perubahan yang belum disimpan. Simpan atau Batal dan keluar.</string>
     <string name="unsaved_changes_title">Perubahan Tidak Tersimpan</string>
     <string name="please_wait">Harap tunggu…</string>
 
@@ -767,8 +767,8 @@
     <string name="notificationconfig_event_ProactiveNotification">Pemberitahuan Pengetikan</string>
     <string name="notificationconfig_event_OutgoingCall">Panggilan Keluar</string>
     <string name="notificationconfig_event_SecurityMessage">Pesan Keamanan</string>
-    <string name="notificationconfig_notification_sound">​​Suara pada perangkat notifikasi</string>
-    <string name="notificationconfig_playback_sound">​​Suara pada perangkat pemutaran</string>
+    <string name="notificationconfig_notification_sound">Suara pada perangkat notifikasi</string>
+    <string name="notificationconfig_playback_sound">Suara pada perangkat pemutaran</string>
     <string name="notificationconfig_popup_notification">Pemberitahuan popup</string>
     <string name="notificationconfig_vibration">Getaran</string>
     <string name="notificationconfig_sound_file">File suara:</string>
@@ -781,13 +781,13 @@
     <string name="media_configform_audio_device_config_changed">Konfigurasi perangkat audio diubah</string>
     <string name="media_configform_audio_device_config_management_click">Klik di sini untuk pengelolaan perangkat</string>
     <string name="media_configform_preview">Pratinjau</string>
-    <string name="media_security_checksum_mismatch">&lt;html>Internal checksum paket checksum ZRTP.&lt;br/>Jika Anda sering melihat pesan ini, ini berarti serangan denial-of-service!&lt;/html></string>
-    <string name="media_security_data_send_failed">&lt;html>Gagal mengirim data enkripsi. Koneksi data internet atau rekan sedang down.&lt;br/>&lt;b>Panggilan Anda tidak aman&lt;/b>&lt;br/>Kode kesalahan: %1$s&lt;/html></string>
-    <string name="imedia_security_retry_rate_exceeded">&lt;html>Terlalu banyak percobaan ulang selama negosiasi keamanan. Ini dapat berarti bahwa pihak lain memiliki masalah koneksi internet.&lt;br/>&lt;b>Panggilan Anda tidak aman&lt;/b>&lt;br/>Kode kesalahan: %1$s&lt;/html></string>
-    <string name="media_security_internal_protocol_error">&lt;html>Terjadi kesalahan protokol internal.&lt;br/>&lt;b>Panggilan Anda tidak aman&lt;/b>&lt;br/>Kode kesalahan: %1$s&lt;/html ></string>
-    <string name="media_security_warning_no_rs_match">&lt;html>Tidak ada rahasia bersama yang dipertahankan.&lt;br/>&lt;b>Verifikasi SAS direkomendasikan&lt;/b>&lt;/html></string>
-    <string name="media_security_warning_no_expected_rs_match">&lt;html>Rahasia bersama retensi yang diharapkan tidak ada.&lt;br/>&lt;b>Verifikasi SAS diperlukan&lt;/b>&lt;br/>Jika kode SAS tidak cocok, maka hangup dan coba lagi&lt;/html></string>
-    <string name="media_security_zrtp_generic_message">&lt;html>Masalah ZRTP parah terdeteksi.&lt;br/>&lt;b>Panggilan Anda tidak aman&lt;/b>&lt;br/>Kode kesalahan : %1$s&lt;/html></string>
+    <string name="media_security_checksum_mismatch">&lt;html&gt;Internal checksum paket checksum ZRTP.&lt;br/&gt;Jika Anda sering melihat pesan ini, ini berarti serangan denial-of-service!&lt;/html&gt;</string>
+    <string name="media_security_data_send_failed">&lt;html&gt;Gagal mengirim data enkripsi. Koneksi data internet atau rekan sedang down.&lt;br/&gt;&lt;b&gt;Panggilan Anda tidak aman&lt;/b&gt;&lt;br/&gt;Kode kesalahan: %1$s&lt;/html&gt;</string>
+    <string name="imedia_security_retry_rate_exceeded">&lt;html&gt;Terlalu banyak percobaan ulang selama negosiasi keamanan. Ini dapat berarti bahwa pihak lain memiliki masalah koneksi internet.&lt;br/&gt;&lt;b&gt;Panggilan Anda tidak aman&lt;/b&gt;&lt;br/&gt;Kode kesalahan: %1$s&lt;/html&gt;</string>
+    <string name="media_security_internal_protocol_error">&lt;html&gt;Terjadi kesalahan protokol internal.&lt;br/&gt;&lt;b&gt;Panggilan Anda tidak aman&lt;/b&gt;&lt;br/&gt;Kode kesalahan: %1$s&lt;/html &gt;</string>
+    <string name="media_security_warning_no_rs_match">&lt;html&gt;Tidak ada rahasia bersama yang dipertahankan.&lt;br/&gt;&lt;b&gt;Verifikasi SAS direkomendasikan&lt;/b&gt;&lt;/html&gt;</string>
+    <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Rahasia bersama retensi yang diharapkan tidak ada.&lt;br/&gt;&lt;b&gt;Verifikasi SAS diperlukan&lt;/b&gt;&lt;br/&gt;Jika kode SAS tidak cocok, maka hangup dan coba lagi&lt;/html&gt;</string>
+    <string name="media_security_zrtp_generic_message">&lt;html&gt;Masalah ZRTP parah terdeteksi.&lt;br/&gt;&lt;b&gt;Panggilan Anda tidak aman&lt;/b&gt;&lt;br/&gt;Kode kesalahan : %1$s&lt;/html&gt;</string>
     <string name="media_security_zrtp_handshake_timeout">Panggilan tidak aman; Batas waktu jabat tangan RTP: %1$s</string>
 
     <!-- DTLS-SRTP Securing -->
@@ -855,8 +855,8 @@
     <string name="zid_reset_done">ZID telah diatur ulang</string>
 
     <!-- Settings -->
-    <string name="commit_progress_message">Menyimpan perubahan akun, harap tunggu&#8230;</string>
-    <string name="commit_progress_title">"Berkomitmen&#8230;"</string>
+    <string name="commit_progress_message">Menyimpan perubahan akun, harap tunggu…</string>
+    <string name="commit_progress_title">"Berkomitmen…"</string>
     <string name="settings_not_set">(Tidak ditentukan)</string>
 
     <!-- Encoding settings -->
@@ -870,7 +870,7 @@
 
     <!-- STUN/Jingle Nodes list -->
     <string name="service_gui_SERVERS_LIST_ADD_SERVER">Tambah server</string>
-    <string name="service_gui_SERVERS_LIST_EMPTY">Daftarnya kosong. Klik untuk menambahkan entri baru&#8230;</string>
+    <string name="service_gui_SERVERS_LIST_EMPTY">Daftarnya kosong. Klik untuk menambahkan entri baru…</string>
 
     <!-- Jingle Nodes edit -->
     <string name="service_gui_JINGLE_EDIT_JID">Alamat JID</string>
@@ -904,7 +904,7 @@
 
     <!-- Jabber preferences -->
     <string name="jbr_auto_stun_discovery">Menemukan server STUN/TURN otomatis</string>
-    <string name="jbr_connection_summary">Setel Detail Koneksi&#8230;</string>
+    <string name="jbr_connection_summary">Setel Detail Koneksi…</string>
     <string name="jbr_connection">Pengaturan Koneksi</string>
     <string name="jbr_jingle_disable">Nonaktifkan panggilan (Jingle)</string>
     <string name="jbr_jingle_summary">(panggilan audio dan video dengan XMPP)</string>
@@ -913,7 +913,7 @@
     <string name="jbr_gmail_notifications">Pemberitahuan Gmail untuk pesan baru</string>
     <string name="jbr_google_contact_search">pencarian Google Contacts</string>
     <string name="jbr_gtalk_domain">Domain yang akan menggunakan panggilan GTalk</string>
-    <string name="jbr_ice_summary">Konfigurasikan opsi ICE&#8230;</string>
+    <string name="jbr_ice_summary">Konfigurasikan opsi ICE…</string>
     <string name="jbr_jingle_auto">Auto temukan relai Jingle Nodes</string>
     <string name="jbr_jingle_list">Tambahan Jingle Nodes…</string>
     <string name="jbr_jingle_list_summary">Node Jingle tambahan yang ditetapkan pengguna untuk digunakan</string>
@@ -941,11 +941,11 @@
     <string name="jbr_server_options">Opsi server</string>
     <string name="jbr_store_password">Menyimpan kata sandi</string>
     <string name="jbr_store_password_summary">Simpan kata sandi untuk masuk otomatis saat aplikasi memulai</string>
-    <string name="jbr_stun_list">Server STUN/TURN tambahan&#8230;</string>
+    <string name="jbr_stun_list">Server STUN/TURN tambahan…</string>
     <string name="jbr_stun_list_summary">Server STUN/TURN tambahan yang ditetapkan pengguna untuk digunakan</string>
     <string name="jbr_telephony_domain">Domain telepon</string>
     <string name="jbr_telephony_voip_pbx">Telephony VoIP-PBX</string>
-    <string name="jbr_telephony_summary">Konfigurasikan opsi telephony&#8230;</string>
+    <string name="jbr_telephony_summary">Konfigurasikan opsi telephony…</string>
     <string name="jbr_use_default_stun">Gunakan server Jitsi STUN (fallback)</string>
     <string name="jbr_use_ice">Gunakan ICE</string>
     <string name="jbr_use_upnp">Gunakan UPnP</string>
@@ -1058,9 +1058,9 @@
 
     <!-- TTS Language -->
     <string name="tts_delay">Pesan Teks ke Speech delay (ms)</string>
-    <string name="tts_settings">Pengaturan TTS umum&#8230;</string>
-    <string name="tts_disable">Nonaktifkan Text &#x27A1; Speech</string>
-    <string name="tts_enable">Aktifkan Text &#x27A1; Speech</string>
+    <string name="tts_settings">Pengaturan TTS umum…</string>
+    <string name="tts_disable">Nonaktifkan Text ➡ Speech</string>
+    <string name="tts_enable">Aktifkan Text ➡ Speech</string>
     <string name="tts_synthesis">Isikan teks untuk berbicara atau disintesis dan simpan ke file:</string>
     <string name="tts_voice">Suara TTS default:</string>
     <string name="loading_wait">Sedang memuat, harap tunggu…</string>
@@ -1206,7 +1206,9 @@
     <string name="opus_sampling_rate">Tingkat pengambilan sampel</string>
     <string name="opus_bitrate">Bitrate rata-rata penyandi (kbps)</string>
     <string name="opus_complexity">Kompleksitas penyandiaksaraan</string>
-    <string name="opus_min_expected_packet_loss">Paket kerugian minimum yang diharapkan ( %)</string>
+    <string name="opus_min_expected_packet_loss">Paket kerugian minimum yang diharapkan (%)</string>
+    <string name="opus_dtx_enable">Pengaktifan Opus Discontinuous Transmission (DTX) disarankan untuk mengakomodasi jeda alami dalam percakapan saat melakukan panggilan suara.</string>
+    <string name="opus_fec_enable">Aktifkan FEC in-band Opus untuk komunikasi suara interaktif dan panggilan waktu nyata melalui jaringan yang mengalami kehilangan paket atau memiliki latensi tinggi.</string>
     <string name="opus_encoder_settings">Konfigurasikan pengaturan encoder Opus</string>
     <string name="opus_use_dtx">Gunakan DTX</string>
     <string name="opus_use_fec">Gunakan inband FEC</string>
@@ -1270,9 +1272,8 @@
     <string name="storage_permission_denied_feedback">Menyimpan konten yang dikirim dan diterima dalam penyimpanan tidak akan diizinkan sampai Anda mengabulkan permintaan izin</string>
 
     <string name="all_permission_denied_dialog_title">Semua permintaan izin</string>
-    <string name="all_permissions_denied_feedback">aTalk mungkin tidak berfungsi dengan benar atau mungkin memiliki perilaku tidak terduga karena beberapa layanan telah ditolak!\nJika anda telah memilih \"Jangan tanyakan lagi \" pilihan, anda harus pergi ke Pengaturan Android - >INFO APP bagi aTalk untuk mengaktifkan izin akses sumber daya</string>
-    <string name="permission_denied_all_alert">aTalk tidak akan berfungsi dengan baik. Anda telah menolak aTalk dari semua izin!\nAnda harus pergi ke Pengaturan Android -> INFO APP bagi aTalk untuk mengaktifkan izin akses sumber daya</string>
-
+    <string name="all_permissions_denied_feedback">aTalk mungkin tidak berfungsi dengan benar atau mungkin memiliki perilaku tidak terduga karena beberapa layanan telah ditolak!\nJika anda telah memilih \"Jangan tanyakan lagi \" pilihan, anda harus pergi ke Pengaturan Android - &gt;INFO APP bagi aTalk untuk mengaktifkan izin akses sumber daya</string>
+    <string name="permission_denied_all_alert">aTalk tidak akan berfungsi dengan baik. Anda telah menolak aTalk dari semua izin!\nAnda harus pergi ke Pengaturan Android -&gt; INFO APP bagi aTalk untuk mengaktifkan izin akses sumber daya.</string>
     <string name="permission_rationale_message">Anda disajikan dengan setiap layanan yang dibutuhkan olehTalk;izinkan aTalk mengakses layanan ini untuk fitur lengkap yang didukung</string>
     <string name="permission_rationale_settings_button_text">SETTINGS</string>
     <string name="permission_rationale_title">aTalk memerlukan izin</string>

@@ -72,7 +72,7 @@
     <string name="call_transfer_call">Preniesť hovor</string>
     <string name="call_transfer">Prenos</string>
     <string name="call_transfer_failed">Prepojenie hovoru zlyhalo: %1$s ⇢ %2$s\n%3$s</string>
-    <string name="call_transfer_hint">Vyberte názov kontaktu, ktorý si želáte preniesť a kliknite na Preniesť</string>
+    <string name="call_transfer_hint">Vyberte názov kontaktu, ktorý si želáte preniesť a kliknite na Preniesť.</string>
     <string name="call_transfer_msg">%1$s presmerovanie hovoru na… %2$s</string>
 
     <string name="attach_picture">Obrázky</string>
@@ -603,25 +603,25 @@
     <!-- Security certificates -->
     <string name="trust_always">Vždy dôverujte tomuto certifikátu</string>
     <string name="cert_dialog_title">Overenie certifikátu</string>
-    <string name="cert_dialog_description">&lt;html>%1$s cannot verify the identity of the server when connecting to&lt;br/>&lt;b>%2$s&lt;/b>&lt;br/>&lt;br/>The certificate is not trusted (a self-signed certificate), which means that the server\'s identity cannot be automatically verified.&lt;br/>&lt;br/>Proceed with connection for this instance only?&lt;br/>For more option and info, click Show Certificate.&lt;/html></string>
-    <string name="cert_dialog_description_no_host">&lt;html>%1$s cannot verify the
-        identity of the server\'s certificate.&lt;br/>&lt;br/>
+    <string name="cert_dialog_description">&lt;html&gt;%1$s cannot verify the identity of the server when connecting to&lt;br/&gt;&lt;b&gt;%2$s&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;The certificate is not trusted (a self-signed certificate), which means that the server\'s identity cannot be automatically verified.&lt;br/&gt;&lt;br/&gt;Proceed with connection for this instance only?&lt;br/&gt;For more option and info, click Show Certificate.&lt;/html&gt;</string>
+    <string name="cert_dialog_description_no_host">&lt;html&gt;%1$s cannot verify the
+        identity of the server\'s certificate.&lt;br/&gt;&lt;br/&gt;
         The certificate is not trusted (a self-signed certificate), which means that the server\'s
-        identity cannot be automatically verified.&lt;br/>&lt;br/>
-        Proceed with connection for this instance only?&lt;br/>
-        For more option and info, click "Show Certificate".&lt;/html></string>
-    <string name="cert_dialog_client_description">&lt;html>%1$s cannot verify the
-        identity of the connecting client.&lt;br/>&lt;br/>
+        identity cannot be automatically verified.&lt;br/&gt;&lt;br/&gt;
+        Proceed with connection for this instance only?&lt;br/&gt;
+        For more option and info, click "Show Certificate".&lt;/html&gt;</string>
+    <string name="cert_dialog_client_description">&lt;html&gt;%1$s cannot verify the
+        identity of the connecting client.&lt;br/&gt;&lt;br/&gt;
         The certificate is not trusted (a self-signed certificate), which means that the client\'s
-        identity cannot be automatically verified.&lt;br/>&lt;br/>
-        Proceed with connection for this instance only?&lt;br/>
-        For more option and info, click "Show Certificate".&lt;/html></string>
-    <string name="cert_dialog_peer_description">&lt;html>%1$s cannot verify the
-        identity of the peer %2$s.&lt;br/>&lt;br/>
+        identity cannot be automatically verified.&lt;br/&gt;&lt;br/&gt;
+        Proceed with connection for this instance only?&lt;br/&gt;
+        For more option and info, click "Show Certificate".&lt;/html&gt;</string>
+    <string name="cert_dialog_peer_description">&lt;html&gt;%1$s cannot verify the
+        identity of the peer %2$s.&lt;br/&gt;&lt;br/&gt;
         The certificate is not trusted (a self-signed certificate), which means that the peer\'s
-        identity cannot be automatically verified.&lt;br/>&lt;br/>
-        Proceed with connection for this instance only?&lt;br/>
-        For more option and info, click "Show Certificate".&lt;/html></string>
+        identity cannot be automatically verified.&lt;br/&gt;&lt;br/&gt;
+        Proceed with connection for this instance only?&lt;br/&gt;
+        For more option and info, click "Show Certificate".&lt;/html&gt;</string>
     <string name="proceed">pokračovať</string>
     <string name="cert_info_issued_to">&lt;b&gt;Vydané pre&lt;/b&gt;</string>
     <string name="cert_info_chain">Reťaz certifikátu:</string>
@@ -1200,7 +1200,9 @@
     <string name="opus_sampling_rate">Vzorkovacia frekvencia</string>
     <string name="opus_bitrate">Priemerný dátový tok enkodéra (kb/s)</string>
     <string name="opus_complexity">Zložitosť kódovania</string>
-    <string name="opus_min_expected_packet_loss">Minimálna očakávaná strata paketov (%%)</string>
+    <string name="opus_min_expected_packet_loss">Minimálna očakávaná strata paketov (%)</string>
+    <string name="opus_dtx_enable">Odporúča sa povoliť funkciu Opus Discontinuous Transmission (DTX), ktorá zabezpečuje prirodzené pauzy v konverzácii počas hlasových hovorov.</string>
+    <string name="opus_fec_enable">Aktivujte in-band FEC pre kodek Opus na účely interaktívnej hlasovej komunikácie a hovorov v reálnom čase v sieťach so stratami alebo vysokou latenciou.</string>
     <string name="opus_encoder_settings">Konfigurácia nastavení enkodéra Opus</string>
     <string name="opus_use_dtx">Použite DTX</string>
     <string name="opus_use_fec">Použite inband FEC</string>

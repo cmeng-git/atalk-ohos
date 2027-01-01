@@ -412,7 +412,7 @@
 
     <string name="address">Adresse</string>
     <string name="home">Telefon</string>
-        <string name="invalid_address">Ungültige Adresse: %1$s</string>
+    <string name="invalid_address">Ungültige Adresse: %1$s</string>
     <string name="join">Beitreten</string>
 
     <string name="join_automatically">Automatisch beitreten</string>
@@ -759,8 +759,8 @@
     <string name="notificationconfig_event_ProactiveNotification">Eingeben von Benachrichtigungen</string>
     <string name="notificationconfig_event_OutgoingCall">Ausgehender Anruf</string>
     <string name="notificationconfig_event_SecurityMessage">Sicherheitsmeldung</string>
-    <string name="notificationconfig_notification_sound">​​Benachrichtigungsklang</string>
-    <string name="notificationconfig_playback_sound">​​Wiedergabeklang</string>
+    <string name="notificationconfig_notification_sound">Benachrichtigungsklang</string>
+    <string name="notificationconfig_playback_sound">Wiedergabeklang</string>
     <string name="notificationconfig_popup_notification">Popup-Benachrichtigung</string>
     <string name="notificationconfig_vibration">Vibration</string>
     <string name="notificationconfig_sound_file">Audiodatei:</string>
@@ -1197,6 +1197,8 @@
     <string name="opus_bitrate">Encoder durchschnittliche Bitrate (kbps)</string>
     <string name="opus_complexity">Encoderkomplexität</string>
     <string name="opus_min_expected_packet_loss">Minimaler erwarteter Paketverlust (%)</string>
+    <string name="opus_dtx_enable">Die Aktivierung von Opus Discontinuous Transmission (DTX) wird empfohlen, um natürliche Gesprächspausen bei Sprachanrufen zu berücksichtigen.</string>
+    <string name="opus_fec_enable">Aktivieren Sie Opus In-Band-FEC für interaktive Sprachkommunikation und Echtzeitanrufe über Netzwerke mit Paketverlusten oder hoher Latenz.</string>
     <string name="opus_encoder_settings">Opus-Encodereinstellungen konfigurieren</string>
     <string name="opus_use_dtx">Verwenden von DTX</string>
     <string name="opus_use_fec">Verwenden von Inband FEC</string>

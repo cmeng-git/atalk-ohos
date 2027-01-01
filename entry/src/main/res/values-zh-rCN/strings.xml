@@ -74,6 +74,7 @@
     <string name="call_transfer_failed">无法继续呼叫转移：%1$s ⇢ %2$s\n%3$s</string>
     <string name="call_transfer_hint">选择您要转接到的联系人的姓名，然后点击转接。</string>
     <string name="call_transfer_msg">%1$s 呼叫转移到… %2$s</string>
+
     <string name="attach_picture">图片</string>
     <string name="attach_take_picture">拍照</string>
     <string name="attach_video">视频</string>
@@ -118,7 +119,7 @@
     <string name="add_contact_failed">无法添加 ID 为 %1$s 的联系人</string>
     <string name="add_contact_error">添加联系人错误</string>
     <string name="add_contact_error_exist">联系人 %1$s 已存在于您的联系人列表中。</string>
-    <string name="add_contact_error_network">服务器没有响应我们添加与聊天 ID 的联系的请求：%1$s。</string>
+    <string name="add_contact_error_network">服务器没有响应我们添加 jid 为 %1$s 的联系人的请求。</string>
     <string name="add_contact_error_not_supported">添加 ID 为 %1$s 的联系人失败。不支持操作。</string>
     <string name="add_contact_error_not_connected">您需要连接才能添加联系人。请登录所选提供商并重试。</string>
     <string name="add_group_error_local">无法添加名称为：%1$s 的群组。问题发生在本地 IO 操作期间。</string>
@@ -445,19 +446,19 @@
     <string name="network_assert_error">Jabber 提供网络服务必须先登录才能进行通信。</string>
     <string name="no">否</string>
     <string name="not_authorized">未授权</string>
-    <string name="not_authorized_hint">您无权访问服务器。检查账户设置、密码或启用 IB 注册并重试：\n%1$s"</string>
+    <string name="not_authorized_hint">您无权访问服务器。检查账户设置、密码或启用 IB 注册并重试：\n%1$s</string>
     <string name="offline">离线</string>
     <string name="ok">确定</string>
     <string name="online">在线</string>
     <string name="open_file_vai_image">点击打开文件。</string>
     <string name="play">播放</string>
     <string name="rename">重命名</string>
-    <string name="registration_required">服务器账户注册错误：\n%1$s"</string>
+    <string name="registration_required">服务器账户注册错误：\n%1$s</string>
     <string name="save">保存</string>
     <string name="submit">提交</string>
     <string name="user_login">请登录</string>
     <string name="work">工作</string>
-    <string name="xmpp_connection_error">XMPP 连接时遇到问题：\n%1$s"</string>
+    <string name="xmpp_connection_error">XMPP 连接时遇到问题：\n%1$s</string>
 
     <!-- Call -->
     <string name="btn_video_tooltip">切换视频</string>
@@ -603,25 +604,10 @@
     <!-- Security certificates -->
     <string name="trust_always">始终信任此证书</string>
     <string name="cert_dialog_title">证书验证</string>
-    <string name="cert_dialog_description">&lt;html&gt;%1$s 在连接到时无法验证服务器的身份&lt;br/&gt;&lt;b&gt;%2$s&lt;/b&gt;&lt;br/&gt;&lt;br /&gt;证书不受信任（自签名证书），这意味着无法自动验证服务器的身份。&lt;br /&gt;&lt;br /&gt;是否仅针对此实例继续连接？&lt;br /&gt;有关更多选项和信息，请单击“显示证书”。&lt;/html&gt;</string>
-    <string name="cert_dialog_description_no_host">&lt;html&gt;%1$s 无法验证
-         服务器证书的身份。&lt;br /&gt;&lt;br /&gt;
-         该证书不受信任（自签名证书），这意味着服务器的
-         无法自动验证身份。&lt;br /&gt;&lt;br /&gt;
-         仅针对此实例继续连接？&lt;br /&gt;
-         有关更多选项和信息，请单击“显示证书”。&lt;/html&gt;</string>
-    <string name="cert_dialog_client_description">&lt;html&gt;%1$s 无法验证
-         连接客户端的身份。&lt;br /&gt;&lt;br /&gt;
-         该证书不受信任（自签名证书），这意味着客户端的
-         无法自动验证身份。&lt;br /&gt;&lt;br /&gt;
-         仅针对此实例继续连接？&lt;br /&gt;
-         有关更多选项和信息，请单击“显示证书”。&lt;/html&gt;</string>
-    <string name="cert_dialog_peer_description">&lt;html&gt;%1$s 无法验证
-         对等点 %2$s 的身份。&lt;br /&gt;&lt;br /&gt;
-         该证书不受信任（自签名证书），这意味着对等方的
-         无法自动验证身份。&lt;br /&gt;&lt;br /&gt;
-         仅针对此实例继续连接？&lt;br /&gt;
-         有关更多选项和信息，请单击“显示证书”。&lt;/html&gt;</string>
+    <string name="cert_dialog_description">&lt;html&gt;%1$s 在连接到时无法验证服务器的身份&lt;br /&gt;&lt;b&gt;%2$s&lt;/b&gt;&lt;br /&gt;&lt;br /&gt;证书不受信任（自签名证书），这意味着无法自动验证服务器的身份。&lt;br /&gt;&lt;br /&gt;是否仅针对此实例继续连接？&lt;br /&gt;有关更多选项和信息，请单击“显示证书”。&lt;/html&gt;</string>
+    <string name="cert_dialog_description_no_host">&lt;html&gt;%1$s 无法验证服务器证书的身份。&lt;br /&gt;&lt;br /&gt;该证书不受信任（自签名证书），这意味着服务器的无法自动验证身份。&lt;br /&gt;&lt;br /&gt;仅针对此实例继续连接？&lt;br /&gt;有关更多选项和信息，请单击“显示证书”。&lt;/html&gt;</string>
+    <string name="cert_dialog_client_description">&lt;html&gt;%1$s 无法验证连接客户端的身份。&lt;br /&gt;&lt;br /&gt;该证书不受信任（自签名证书），这意味着客户端的无法自动验证身份。&lt;br /&gt;&lt;br /&gt;仅针对此实例继续连接？&lt;br /&gt;有关更多选项和信息，请单击“显示证书”。&lt;/html&gt;</string>
+    <string name="cert_dialog_peer_description">&lt;html&gt;%1$s 无法验证对等点 %2$s 的身份。&lt;br /&gt;&lt;br /&gt;该证书不受信任（自签名证书），这意味着对等方的无法自动验证身份。&lt;br /&gt;&lt;br /&gt;仅针对此实例继续连接？&lt;br /&gt;有关更多选项和信息，请单击“显示证书”。&lt;/html&gt;</string>
     <string name="proceed">继续</string>
     <string name="cert_info_issued_to">&lt;b&gt;颁发给&lt;/b&gt;</string>
     <string name="cert_info_chain">证书链：</string>
@@ -651,6 +637,7 @@
     <string name="unsaved_changes">您有未保存的更改。保存或取消并退出。</string>
     <string name="unsaved_changes_title">未保存的更改</string>
     <string name="please_wait">请稍候…</string>
+
     <!-- Security info -->
     <string name="security_audio_not_secure">音频不安全</string>
     <string name="security_call_not_secured_tooltip">调用不安全。</string>
@@ -776,13 +763,13 @@
     <string name="media_configform_audio_device_config_changed">音频设备配置已更改</string>
     <string name="media_configform_audio_device_config_management_click">点击此处进行设备管理</string>
     <string name="media_configform_preview">预览</string>
-    <string name="media_security_checksum_mismatch">&lt;html&gt;内部 ZRTP 数据包校验和不匹配。&lt;br/&gt;如果您经常看到此短信，这可能意味着拒绝服务攻击！&lt;/html&gt;</string>
-    <string name="media_security_data_send_failed">&lt;html&gt;发送加密数据失败。互联网数据连接或对等端已关闭。&lt;br/&gt;&lt;b&gt;您的通话不安全&lt;/b&gt;&lt;br/&gt;错误代码：%1$s&lt;/html&gt;</string>
-    <string name="imedia_security_retry_rate_exceeded">&lt;html&gt;安全协商期间重试次数过多。这可能意味着对方有网络连接问题。&lt;br/&gt;&lt;b&gt;您的通话不安全&lt;/b&gt;&lt;br/&gt;错误代码：%1$s&lt;/html&gt;</string>
-    <string name="media_security_internal_protocol_error">&lt;html&gt;出现内部协议错误。&lt;br/&gt;&lt;b&gt;你的调用不安全&lt;/b&gt;&lt;br/&gt;错误代码：%1$s&lt;/html &gt;</string>
-    <string name="media_security_warning_no_rs_match">&lt;html&gt;没有可用的保留共享秘密。&lt;br/&gt;&lt;b&gt;建议使用 SAS 验证&lt;/b&gt;&lt;/html&gt;</string>
-    <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;缺少预期的保留共享机密。&lt;br/&gt;&lt;b&gt;需要 SAS 验证&lt;/b&gt;&lt;br/&gt;如果 SAS 代码不匹配，则挂断 然后重试&lt;/html&gt;</string>
-    <string name="media_security_zrtp_generic_message">&lt;html&gt;检测到严重的 ZRTP 问题。&lt;br/&gt;&lt;b&gt;您的通话不安全&lt;/b&gt;&lt;br/&gt;错误代码：%1$s&lt;/html&gt;</string>
+    <string name="media_security_checksum_mismatch">&lt;html&gt;内部 ZRTP 数据包校验和不匹配。&lt;br /&gt;如果您经常看到此短信，这可能意味着拒绝服务攻击！&lt;/html&gt;</string>
+    <string name="media_security_data_send_failed">&lt;html&gt;发送加密数据失败。互联网数据连接或对等端已关闭。&lt;br /&gt;&lt;b&gt;您的通话不安全&lt;/b&gt;&lt;br/&gt;错误代码：%1$s&lt;/html&gt;</string>
+    <string name="imedia_security_retry_rate_exceeded">&lt;html&gt;安全协商期间重试次数过多。这可能意味着对方有网络连接问题。&lt;br/&gt;&lt;b&gt;您的通话不安全&lt;/b&gt;&lt;br /&gt;错误代码：%1$s&lt;/html&gt;</string>
+    <string name="media_security_internal_protocol_error">&lt;html&gt;出现内部协议错误。&lt;br /&gt;&lt;b&gt;你的调用不安全&lt;/b&gt;&lt;br/&gt;错误代码：%1$s&lt;/html &gt;</string>
+    <string name="media_security_warning_no_rs_match">&lt;html&gt;没有可用的保留共享秘密。&lt;br /&gt;&lt;b&gt;建议使用 SAS 验证&lt;/b&gt;&lt;/html&gt;</string>
+    <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;缺少预期的保留共享机密。&lt;br /&gt;&lt;b&gt;需要 SAS 验证&lt;/b&gt;&lt;br /&gt;如果 SAS 代码不匹配，则挂断 然后重试&lt;/html&gt;</string>
+    <string name="media_security_zrtp_generic_message">&lt;html&gt;检测到严重的 ZRTP 问题。&lt;br /&gt;&lt;b&gt;您的通话不安全&lt;/b&gt;&lt;br /&gt;错误代码：%1$s&lt;/html&gt;</string>
     <string name="media_security_zrtp_handshake_timeout">通话不安全； RTP 握手超时：%1$s</string>
 
     <!-- DTLS-SRTP Securing -->
@@ -1201,6 +1188,8 @@
     <string name="opus_bitrate">编码器平均比特率（kbps）</string>
     <string name="opus_complexity">编码器复杂度</string>
     <string name="opus_min_expected_packet_loss">最小预期丢包率(%)</string>
+    <string name="opus_dtx_enable">建议启用 Opus 非连续传输 (DTX) 功能，以便在语音通话中呈现自然的对话停顿。</string>
+    <string name="opus_fec_enable">在丢包或高延迟网络环境下，为交互式语音和实时通话启用 Opus 带内前向纠错（In-band FEC）。</string>
     <string name="opus_encoder_settings">配置 Opus 编码器设置</string>
     <string name="opus_use_dtx">使用 DTX</string>
     <string name="opus_use_fec">使用带内 FEC</string>
@@ -1246,7 +1235,7 @@
     <string name="camera_permission_denied_feedback">在您授予权限请求之前，所有与相机相关的活动都将不可用</string>
 
     <string name="contacts_permission_denied_dialog_title">联系人权限请求</string>
-    <string name="contacts_permission_denied_feedback">电话状态访问和通话设置需要联系人权限</string>
+    <string name="contacts_permission_denied_feedback">需要联系人权限以在 Telephony VoIP-PBX 设置中访问电话号码。</string>
 
     <string name="music_permission_denied_dialog_title">音乐和音频许可请求</string>
     <string name="music_permission_denied_feedback">在您授予权限请求之前，无法访问媒体音频文件</string>

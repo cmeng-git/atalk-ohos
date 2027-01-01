@@ -1,5 +1,27 @@
 Project aTalk-ohos Release Notes
 =========================================================================
+Version:        1.02.200 (102200)
+Release Date:   01/01/2027
+Author:         cmeng
+- Sync source to atalk-android 6.6.3.
+- When changing facing camera during SRTP video call (RTP media stream restarts, re-keys, or switches codecs/tracks),
+  sequence numbers on the sender side get reset or jump backward. SrtpCryptoContext#checkReplay() must perform
+  update(seqNo, guessedIndex) and return SrtpErrorStatus.OK. Instead, it returned early
+  with SrtpErrorStatus.REPLAY_OLD, and dropped all outgoing RTP packets continuously.
+- Fix the IllegalStateException while stopping or closing the camera stream: Handler sending message to a Handler on a dead thread issue.
+- When old/duplicate packets received in VP8 DePacketizer.doProcess(), resync sequence number (lastSentSeq = inSeq)
+  to correctly process new incoming packet.
+- When repeated JingleMessage.ACTION_PROCEED is received, do not send JINGLE_MESSAGE_PROPOSE notification.
+- Skip sending of jingle session-initiate stanza if repeated JingleMessage.Proceed is received from remote.
+- Replace C-style array declaration with Java-style array declaration in all class files.
+- Narrow scope of keep rules for better R8 App Optimization rate.
+- When retransmitting STUN binding requests, ConnectivityCheckServer#getRemoteKey(), its getRemotePassword() may be null.
+  Falls back to parentAgent.getLocalPassword() (or an empty string "" as a last resort) instead of returning null.
+- Add OPUS JNI function to check whether an Opus packet has LBRR (Low Bit-Rate Redundancy) for FEC.
+- Remove InputEvent and all related classes; meant for desktop sharing session unsupported in aTalk.
+- Release apk is now signed with debug signature.
+
+=========================================================================
 Version:        1.02.100 (102100)
 Release Date:   12/18/2026
 Author:         cmeng

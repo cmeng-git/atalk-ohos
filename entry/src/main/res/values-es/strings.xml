@@ -235,7 +235,7 @@
 
     <string name="create">Crear</string>
     <string name="create_call_failed">No se ha podido realizar la llamada.</string>
-    <string name="create_group">Crear un grupo&#8230;</string>
+    <string name="create_group">Crear un grupo…</string>
     <string name="create_group_name_invalid">Nombre de grupo no válido: %1$s</string>
     <string name="create_group_name">En el siguiente campo introducir el nombre del grupo que desea crear.</string>
 
@@ -251,7 +251,7 @@
     <string name="http_authorization_request">Solicitud de autorización HTTP</string>
     <string name="http_authorization_request_instruction">HTTP (%1$s) Autorización para %2$s\nCódigo de validación: %3$s\n¿Acepta esta solicitud de cuenta:\n%4$s?\n\nVerifique que el ID dado coincida con el sitio si está disponible</string>
     <string name="app_libraries">aTalk utiliza las siguientes bibliotecas de terceros: %1$s</string>
-    <string name="atalk_doap">aTalk funciona a la perfección con casi todos los servidores XMPP disponibles en la red, limitado únicamente por las características compatibles de los servidores. Consulte &lt;a href="https://xmpp.org/doap/atalk.doap">atalk.doap&lt;/a> para obtener una lista de los XEP compatibles, estándares para clientes XMPP.</string>
+    <string name="atalk_doap">aTalk funciona a la perfección con casi todos los servidores XMPP disponibles en la red, limitado únicamente por las características compatibles de los servidores. Consulte &lt;a href="https://xmpp.org/doap/atalk.doap"&gt;atalk.doap&lt;/a&gt; para obtener una lista de los XEP compatibles, estándares para clientes XMPP.</string>
     <string name="powered_by">Desarrollado por atalk.org</string>
 
     <!-- PTT Chat -->
@@ -413,10 +413,9 @@
     <string name="invite_reject_busy">Ocupado</string>
     <string name="ignore">Ignorar</string>
     <string name="info">Información</string>
-
     <string name="address">Dirección</string>
     <string name="home">Casa</string>
-        <string name="invalid_address">Dirección inválida: %1$s</string>
+    <string name="invalid_address">Dirección inválida: %1$s</string>
     <string name="join">Unirse</string>
 
     <string name="join_automatically">Unirse automáticamente</string>
@@ -606,30 +605,30 @@
     <!-- Security certificates -->
     <string name="trust_always">Confiar siempre en este certificado</string>
     <string name="cert_dialog_title">Verificación de certificado</string>
-    <string name="cert_dialog_description">&lt;html>%1$s no puede verificar
-    la identidad del servidor cuando se conecta a&lt;br/>&lt;b>%2$s&lt;/b>&lt;br/>&lt;br/>
+    <string name="cert_dialog_description">&lt;html&gt;%1$s no puede verificar
+    la identidad del servidor cuando se conecta a&lt;br/&gt;&lt;b&gt;%2$s&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;
         El certificado no es de confianza (un certificado autofirmado), lo que significa que la identidad
-        del servidor no puede ser verificada automáticamente.&lt;br/>&lt;br/>
-        ¿Procedemos con la conexión sólo para esta instancia?&lt;br/>
-        Para más opciones e información, haz clic en "Mostrar el Certificado".&lt;/html></string>
-    <string name="cert_dialog_description_no_host">&lt;html>%1$s no puede verificar
-    la identidad del certificado del servidor.&lt;br/>&lt;br/>
+        del servidor no puede ser verificada automáticamente.&lt;br/&gt;&lt;br/&gt;
+        ¿Procedemos con la conexión sólo para esta instancia?&lt;br/&gt;
+        Para más opciones e información, haz clic en "Mostrar el Certificado".&lt;/html&gt;</string>
+    <string name="cert_dialog_description_no_host">&lt;html&gt;%1$s no puede verificar
+    la identidad del certificado del servidor.&lt;br/&gt;&lt;br/&gt;
         El certificado no es de confianza (un certificado autofirmado), lo que significa que la identidad
-        del servidor no puede ser verificada automáticamente.&lt;br/>&lt;br/>
-        ¿Procedemos con la conexión sólo para esta instancia?&lt;br/>
-        Para más opciones e información, haz clic en "Mostrar el Certificado".&lt;/html></string>
-    <string name="cert_dialog_client_description">&lt;html>%1$s no se puede verificar
-        la dentidad del cliente que se conecta.&lt;br/>&lt;br/>
+        del servidor no puede ser verificada automáticamente.&lt;br/&gt;&lt;br/&gt;
+        ¿Procedemos con la conexión sólo para esta instancia?&lt;br/&gt;
+        Para más opciones e información, haz clic en "Mostrar el Certificado".&lt;/html&gt;</string>
+    <string name="cert_dialog_client_description">&lt;html&gt;%1$s no se puede verificar
+        la dentidad del cliente que se conecta.&lt;br/&gt;&lt;br/&gt;
         El certificado no es de confianza (un certificado autofirmado), lo que significa que la identidad
-        del cliente no puede ser verificada automáticamente.&lt;br/>&lt;br/>
-        ¿Procedemos con la conexión sólo para esta instancia?&lt;br/>
-        Para más opciones e información, haz clic en "Mostrar el Certificado".&lt;/html></string>
-    <string name="cert_dialog_peer_description">&lt;html>%1$s no se puede verificar
-        la identidad del par %2$s.&lt;br/>&lt;br/>
+        del cliente no puede ser verificada automáticamente.&lt;br/&gt;&lt;br/&gt;
+        ¿Procedemos con la conexión sólo para esta instancia?&lt;br/&gt;
+        Para más opciones e información, haz clic en "Mostrar el Certificado".&lt;/html&gt;</string>
+    <string name="cert_dialog_peer_description">&lt;html&gt;%1$s no se puede verificar
+        la identidad del par %2$s.&lt;br/&gt;&lt;br/&gt;
         El certificado no es de confianza (un certificado autofirmado), lo que significa que la identidad
-        del par no puede ser verificada automáticamente.&lt;br/>&lt;br/>
-        ¿Procedemos con la conexión sólo para esta instancia?&lt;br/>
-        Para más opciones e información, haz clic en "Mostrar el Certificado".&lt;/html></string>
+        del par no puede ser verificada automáticamente.&lt;br/&gt;&lt;br/&gt;
+        ¿Procedemos con la conexión sólo para esta instancia?&lt;br/&gt;
+        Para más opciones e información, haz clic en "Mostrar el Certificado".&lt;/html&gt;</string>
     <string name="proceed">Proceder</string>
     <string name="cert_info_issued_to">&lt;b&gt;Emitido a&lt;/b&gt;</string>
     <string name="cert_info_chain">Cadena de certificados:</string>
@@ -792,7 +791,7 @@
     <string name="media_security_warning_no_rs_match">&lt;html&gt;Ningún secreto compartido retenido disponible.&lt;br/&gt;&lt;b&gt;Se recomienda la verificación SAS&lt;/b&gt;&lt;/html&gt;</string>
     <string name="media_security_warning_no_expected_rs_match">&lt;html&gt;Falta un secreto compartido esperado.&lt;br/&gt;&lt;b&gt;Se requiere verificación SAS&lt;/b&gt;&lt;br/&gt;Si los códigos SAS no coinciden, cuelga y vuelva a intentarlo.&lt;/html&gt;</string>
     <string name="media_security_zrtp_generic_message">&lt;html&gt;Se detectó un problema grave de ZRTP. &lt;br/&gt;&lt;b&gt;Su llamada no es segura &lt;/b&gt;&lt;br/&gt;Código de error: %1$s&lt;/html&gt;</string>
-    <string name="media_security_zrtp_handshake_timeout">La llamada no es segura; tiempo de espera de protocolo de enlace RTP: %s</string>
+    <string name="media_security_zrtp_handshake_timeout">La llamada no es segura; tiempo de espera de protocolo de enlace RTP: %1$s</string>
     <!-- DTLS-SRTP Securing -->
     <string name="media_security_encryption_ended">El cifrado de llamadas ha finalizado: %1$s</string>
 
@@ -1208,7 +1207,9 @@
     <string name="opus_sampling_rate">Frecuencia de muestreo</string>
     <string name="opus_bitrate">Velocidad media de bits del codificador (kbps)</string>
     <string name="opus_complexity">Complejidad del codificador</string>
-    <string name="opus_min_expected_packet_loss">Pérdida mínima esperada de paquetes(%)</string>
+    <string name="opus_min_expected_packet_loss">Pérdida mínima esperada de paquetes (%)</string>
+    <string name="opus_dtx_enable">Se recomienda habilitar la transmisión discontinua (DTX) de Opus para las pausas naturales en las conversaciones durante las llamadas de voz.</string>
+    <string name="opus_fec_enable">Habilita la FEC (corrección de errores hacia adelante) integrada en el flujo Opus para voz interactiva y llamadas en tiempo real a través de redes con pérdidas o de alta latencia.</string>
     <string name="opus_encoder_settings">Configurar los ajustes del codificador Opus</string>
     <string name="opus_use_dtx">Usar DTX</string>
     <string name="opus_use_fec">Usar la banda FEC</string>
